@@ -950,6 +950,23 @@
               ]
             },
             {
+              "id": "blog-web-designer-vs-product-ux-designer-career-paths-webx-design-studio",
+              "title": "Web Designer vs Product UX Designer: Career Paths | Webx Design Studio",
+              "image": "/assets/images/blogs/web-designer-vs-product-ux-designer-cover.svg",
+              "imageAlt": "Web designer versus product UX designer career paths",
+              "dateLabel": "Date: 30 Nov 26",
+              "dateValue": "2026-11-30",
+              "excerpt": "Compare web designer and product UX designer career paths, core skills, portfolios, everyday work, and a practical way to choose your next design role.",
+              "url": "/pages/blogs/web-designer-vs-product-ux-designer-career-paths.html",
+              "tags": [
+                "web designer vs product UX designer",
+                "web design career path",
+                "product UX designer career",
+                "UX designer portfolio",
+                "product design skills"
+              ]
+            },
+            {
               "id": "blog-10-signs-it-s-time-to-redesign-your-website-in-2026-full-redesign-checklist-webx-design-studio",
               "title": "10 Signs It's Time to Redesign Your Website in 2026 (+ Full Redesign Checklist) | Webx Design Studio",
               "image": "/assets/images/blogs/blog-img-4.webp",
@@ -1229,7 +1246,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.826Z",
-          "updatedAt": "2026-11-26T04:18:15.513Z"
+          "updatedAt": "2026-11-30T04:13:07.768Z"
         },
         {
           "id": "work-project-65da9f5d",
@@ -1429,7 +1446,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.826Z",
-          "updatedAt": "2026-11-26T04:18:15.513Z"
+          "updatedAt": "2026-11-30T04:13:07.768Z"
         },
         {
           "id": "work-project-f90fe35b",
@@ -1629,7 +1646,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.827Z",
-          "updatedAt": "2026-11-26T04:18:15.513Z"
+          "updatedAt": "2026-11-30T04:13:07.768Z"
         },
         {
           "id": "work-project-6b65f637",
@@ -1829,7 +1846,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.827Z",
-          "updatedAt": "2026-11-26T04:18:15.513Z"
+          "updatedAt": "2026-11-30T04:13:07.768Z"
         },
         {
           "id": "work-project-065459d6",
@@ -2029,7 +2046,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.827Z",
-          "updatedAt": "2026-11-26T04:18:15.513Z"
+          "updatedAt": "2026-11-30T04:13:07.768Z"
         },
         {
           "id": "work-project-3e820984",
@@ -2229,7 +2246,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.828Z",
-          "updatedAt": "2026-11-26T04:18:15.513Z"
+          "updatedAt": "2026-11-30T04:13:07.768Z"
         },
         {
           "id": "work-project-1c7c5246",
@@ -2429,7 +2446,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.828Z",
-          "updatedAt": "2026-11-26T04:18:15.513Z"
+          "updatedAt": "2026-11-30T04:13:07.768Z"
         }
       ]
     },
@@ -2950,7 +2967,7 @@
           "html": "<nav class=\"bottom-navbar\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Logo\" class=\"logo-full\">\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\">\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"Home\" class=\"nav-icon\">\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"Work\" class=\"nav-icon\">\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"Services\" class=\"nav-icon\">\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"About\" class=\"nav-icon\">\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"Contact\" class=\"nav-icon\">\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"More\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-26T04:18:15.517Z"
+      "updatedAt": "2026-11-30T04:13:07.775Z"
     },
     "blog": {
       "editorType": "generic",
@@ -3254,7 +3271,7 @@
           "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio - Go to homepage\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\"/>\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\" loading=\"lazy\"/>\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\" aria-controls=\"moreMenu\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-26T04:18:15.518Z"
+      "updatedAt": "2026-11-30T04:13:07.777Z"
     },
     "privacy-policy": {
       "editorType": "generic",
@@ -3385,7 +3402,7 @@
           "html": "<nav class=\"bottom-navbar\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Logo\" class=\"logo-full\">\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\">\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"Home\" class=\"nav-icon\">\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"Work\" class=\"nav-icon\">\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"Services\" class=\"nav-icon\">\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"About\" class=\"nav-icon\">\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"Contact\" class=\"nav-icon\">\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"More\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-26T04:18:15.522Z"
+      "updatedAt": "2026-11-30T04:13:07.780Z"
     },
     "term-condition": {
       "editorType": "generic",
@@ -3516,7 +3533,7 @@
           "html": "<nav class=\"bottom-navbar\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Logo\" class=\"logo-full\">\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\">\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"Home\" class=\"nav-icon\">\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"Work\" class=\"nav-icon\">\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"Services\" class=\"nav-icon\">\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"About\" class=\"nav-icon\">\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"Contact\" class=\"nav-icon\">\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"More\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-26T04:18:15.522Z"
+      "updatedAt": "2026-11-30T04:13:07.780Z"
     },
     "about": {
       "editorType": "generic",
@@ -3709,7 +3726,7 @@
           "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\">\n<div class=\"bottom-nav-logo\"> <a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio - Go to homepage\"> <img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\"/> <img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\" loading=\"lazy\"/> </a> </div>\n<div class=\"bottom-nav-container\"> <a href=\"/\" class=\"nav-item\"> <img src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Home</span> </a> <a href=\"/pages/main/work.html\" class=\"nav-item\"> <img src=\"/assets/images/others/work.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Work</span> </a> <a href=\"/pages/main/services.html\" class=\"nav-item\"> <img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Services</span> </a> <a href=\"/pages/main/about.html\" class=\"nav-item active\" aria-current=\"page\"> <img src=\"/assets/images/others/about.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">About</span> </a> <a href=\"/pages/main/contact-page.html\" class=\"nav-item\"> <img src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Contact</span> </a> <button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\" aria-controls=\"moreMenu\"> <svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg> <span class=\"nav-label\">More</span> </button> </div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-26T04:18:15.523Z"
+      "updatedAt": "2026-11-30T04:13:07.781Z"
     },
     "contact": {
       "editorType": "generic",
@@ -3832,7 +3849,7 @@
           "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\">\n<div class=\"bottom-nav-logo\"> <a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio - Go to homepage\"> <img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\"/> <img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\" loading=\"lazy\"/> </a> </div>\n<div class=\"bottom-nav-container\"> <a href=\"/\" class=\"nav-item\"> <img src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Home</span> </a> <a href=\"/pages/main/work.html\" class=\"nav-item\"> <img src=\"/assets/images/others/work.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Work</span> </a> <a href=\"/pages/main/services.html\" class=\"nav-item\"> <img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Services</span> </a> <a href=\"/pages/main/about.html\" class=\"nav-item\"> <img src=\"/assets/images/others/about.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">About</span> </a> <a href=\"/pages/main/contact-page.html\" class=\"nav-item active\" aria-current=\"page\"> <img src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Contact</span>\n</a> <button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\" aria-controls=\"moreMenu\"> <svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg> <span class=\"nav-label\">More</span> </button> </div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-26T04:18:15.524Z"
+      "updatedAt": "2026-11-30T04:13:07.782Z"
     },
     "faq": {
       "editorType": "generic",
@@ -3963,7 +3980,7 @@
           "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio - Go to homepage\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\"/>\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\" loading=\"lazy\"/>\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\" aria-controls=\"moreMenu\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-26T04:18:15.524Z"
+      "updatedAt": "2026-11-30T04:13:07.782Z"
     },
     "services": {
       "editorType": "generic",
@@ -4160,7 +4177,7 @@
           "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\">\r\n        <div class=\"bottom-nav-logo\"> <a href=\"/\" class=\"logo-link\"\r\n                aria-label=\"Webx Design Studio - Go to homepage\"> <img src=\"/assets/images/logos/webx-logo.svg\"\r\n                    alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\" /> <img\r\n                    src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\"\r\n                    loading=\"lazy\" /> </a> </div>\r\n        <div class=\"bottom-nav-container\"> <a href=\"/\" class=\"nav-item\"> <img\r\n                    src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\"\r\n                    height=\"24\" loading=\"lazy\" /> <span class=\"nav-label\">Home</span> </a> <a\r\n                href=\"/pages/main/work.html\" class=\"nav-item\"> <img src=\"/assets/images/others/work.webp\" alt=\"\"\r\n                    class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\" /> <span\r\n                    class=\"nav-label\">Work</span> </a> <a href=\"/pages/main/services.html\" class=\"nav-item active\"\r\n                aria-current=\"page\"> <img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\"\r\n                    aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\" /> <span class=\"nav-label\">Services</span>\r\n            </a> <a href=\"/pages/main/about.html\" class=\"nav-item\"> <img src=\"/assets/images/others/about.webp\" alt=\"\"\r\n                    class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\" /> <span\r\n                    class=\"nav-label\">About</span> </a> <a href=\"/pages/main/contact-page.html\" class=\"nav-item\"> <img\r\n                    src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\"\r\n                    height=\"24\" loading=\"lazy\" /> <span class=\"nav-label\">Contact</span> </a> <button\r\n                class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\"\r\n                aria-controls=\"moreMenu\"> <svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\r\n                    <line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\" />\r\n                    <line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\" />\r\n                    <line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\" />\r\n                </svg> <span class=\"nav-label\">More</span> </button> </div>\r\n    </nav>"
         }
       ],
-      "updatedAt": "2026-11-26T04:18:15.525Z"
+      "updatedAt": "2026-11-30T04:13:07.783Z"
     },
     "service-form": {
       "editorType": "generic",
@@ -4305,7 +4322,7 @@
           "html": "<footer class=\"footer-section-form\">\n<div class=\"footer-container-form\">\n<div class=\"footer-bottom-form\">\n<p class=\"footer-copyright\">&copy;2025 Webx Design Studio. All rights reserved</p>\n</div>\n</div>\n</footer>"
         }
       ],
-      "updatedAt": "2026-11-26T04:18:15.526Z"
+      "updatedAt": "2026-11-30T04:13:07.784Z"
     },
     "thank-you-page": {
       "editorType": "generic",
@@ -4450,7 +4467,7 @@
           "html": "<footer class=\"footer-section animate-section\">\n<div class=\"footer-container\">\n<div class=\"footer-top animate-fade-in\">\n<div class=\"footer-logo\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"footer-logo-img\">\n</div>\n<div class=\"footer-social\">\n<a href=\"https://www.linkedin.com/in/piyushgohil8889/\" target=\"_blank\" class=\"social-icon\" aria-label=\"LinkedIn\">\n<img src=\"/assets/images/icons/linkedin-icon.webp\" alt=\"LinkedIn\" class=\"social-icon-img\">\n</a>\n<a href=\"https://dribbble.com/desinger8889\" target=\"_blank\" class=\"social-icon\" aria-label=\"Dribbble\">\n<img src=\"/assets/images/icons/dribbble-icon.webp\" alt=\"Dribbble\" class=\"social-icon-img\">\n</a>\n<a href=\"https://www.behance.net/Piyushgohil8889\" target=\"_blank\" class=\"social-icon\" aria-label=\"Behance\">\n<img src=\"/assets/images/icons/behance-icon.webp\" alt=\"Behance\" class=\"social-icon-img\">\n</a>\n</div>\n</div>\n<div class=\"footer-section-block animate-slide-up\">\n<h3 class=\"footer-heading\">\nServices\n<button class=\"footer-toggle\" aria-label=\"Toggle Services\">\n<span class=\"accordion-arrow-circle\">\n<svg class=\"arrow-svg\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http:/www.w3.org/2000/svg\">\n<path d=\"M5 12H19M19 12L12 5M19 12L12 19\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n</span>\n</button>\n</h3>\n<div class=\"footer-links\">\n<a href=\"/pages/main/services.html\">UI/UX Design</a>\n<a href=\"/pages/main/services.html\">Web Design</a>\n<a href=\"/pages/main/services.html\">App Design</a>\n<a href=\"/pages/main/services.html\">Marketing Emailer</a>\n<a href=\"/pages/main/services.html\">Social Media</a>\n<a href=\"/pages/main/services.html\">Logo Design</a>\n<a href=\"/pages/main/services.html\">Graphics Design</a>\n<a href=\"/pages/main/services.html\">Tool Design</a>\n<a href=\"/pages/main/services.html\">Document Design</a>\n<a href=\"/pages/main/services.html\">ETC Design</a>\n</div>\n</div>\n<div class=\"footer-section-block animate-slide-up\">\n<h3 class=\"footer-heading\">\nCompany\n<button class=\"footer-toggle\" aria-label=\"Toggle Company\">\n<span class=\"accordion-arrow-circle\">\n<svg class=\"arrow-svg\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http:/www.w3.org/2000/svg\">\n<path d=\"M5 12H19M19 12L12 5M19 12L12 19\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n</span>\n</button>\n</h3>\n<div class=\"footer-links\">\n<a href=\"/pages/main/about.html\">About Us</a>\n<a href=\"/pages/blogs/blogs.html\">Blog</a>\n<a href=\"/pages/main/contact-page.html\">Contact</a>\n<a href=\"/pages/legal/privacy-policy.html\">Privacy Policy</a>\n<a href=\"/pages/legal/term-condition.html\">Terms of Service</a>\n</div>\n</div>\n<div class=\"footer-bottom animate-fade-in\">\n<p class=\"footer-copyright\">&copy; 2025 Webx Design Studio. All rights reserved</p>\n</div>\n</div>\n<div class=\"footer-bg-text\">\n<img src=\"/assets/images/logos/webx-footer-logo-large.svg\" alt=\"Webx\" class=\"footer-bg-image\">\n</div>\n</footer>"
         }
       ],
-      "updatedAt": "2026-11-26T04:18:15.526Z"
+      "updatedAt": "2026-11-30T04:13:07.785Z"
     },
     "claude-fable-5-for-product-designers": {
       "editorType": "generic",
@@ -5315,7 +5332,7 @@
           "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio - Go to homepage\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\"/>\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\" loading=\"lazy\"/>\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\" aria-controls=\"moreMenu\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-26T04:18:15.514Z"
+      "updatedAt": "2026-11-30T04:13:07.774Z"
     },
     "high-converting-landing-page-2026": {
       "editorType": "generic",
@@ -5510,7 +5527,7 @@
           "html": "<nav class=\"bottom-navbar\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Logo\" class=\"logo-full\">\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\">\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"Home\" class=\"nav-icon\">\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"Work\" class=\"nav-icon\">\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"Services\" class=\"nav-icon\">\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"About\" class=\"nav-icon\">\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"Contact\" class=\"nav-icon\">\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"More\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-26T04:18:15.520Z"
+      "updatedAt": "2026-11-30T04:13:07.778Z"
     },
     "website-redesign-checklist-2026": {
       "editorType": "generic",
@@ -5705,7 +5722,7 @@
           "html": "<nav class=\"bottom-navbar\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Logo\" class=\"logo-full\">\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\">\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"Home\" class=\"nav-icon\">\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"Work\" class=\"nav-icon\">\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"Services\" class=\"nav-icon\">\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"About\" class=\"nav-icon\">\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"Contact\" class=\"nav-icon\">\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"More\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-26T04:18:15.521Z"
+      "updatedAt": "2026-11-30T04:13:07.780Z"
     },
     "ai-voice-assistant-form-fields": {
       "editorType": "generic",
@@ -10985,12 +11002,367 @@
         }
       ],
       "updatedAt": "2026-11-26T04:04:08.742Z"
+    },
+    "web-designer-vs-product-ux-designer-career-paths": {
+      "editorType": "generic",
+      "path": "/pages/blogs/web-designer-vs-product-ux-designer-career-paths.html",
+      "title": "Web Designer vs Product UX Designer: Career Paths | Webx Design Studio",
+      "meta": "Compare web designer and product UX designer career paths, core skills, portfolios, everyday work, and a practical way to choose your next design role.",
+      "displayName": "Web Designer vs Product UX Designer: Career Paths | Webx Design Studio",
+      "summary": "blog post • published",
+      "templateStart": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <script async src=\"https://www.googletagmanager.com/gtag/js?id=G-TEN6P4R986\"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-TEN6P4R986');</script>\n  <meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Web Designer vs Product UX Designer: Career Paths | Webx Design Studio</title>\n  <meta name=\"description\" content=\"Compare web designer and product UX designer career paths, core skills, portfolios, everyday work, and a practical way to choose your next design role.\">\n  <meta name=\"robots\" content=\"index, follow\"><meta name=\"author\" content=\"Webx Design Studio\"><meta name=\"theme-color\" content=\"#ff6b00\">\n  <meta name=\"keywords\" content=\"web designer vs product UX designer, web design career path, product UX designer career, UX designer portfolio, product design skills\">\n  <link rel=\"canonical\" href=\"https://webxds.com/pages/blogs/web-designer-vs-product-ux-designer-career-paths.html\">\n  <meta property=\"og:type\" content=\"article\"><meta property=\"og:title\" content=\"Web Designer vs Product UX Designer: Which Career Path Fits You?\"><meta property=\"og:description\" content=\"A visual, practical comparison of web design and product UX careers—what changes, what overlaps, and how to choose.\"><meta property=\"og:url\" content=\"https://webxds.com/pages/blogs/web-designer-vs-product-ux-designer-career-paths.html\"><meta property=\"og:image\" content=\"https://webxds.com/assets/images/blogs/web-designer-vs-product-ux-designer-cover.svg\"><meta property=\"og:image:width\" content=\"1200\"><meta property=\"og:image:height\" content=\"630\"><meta property=\"og:image:alt\" content=\"Web designer versus product UX designer career paths\"><meta property=\"og:site_name\" content=\"Webx Design Studio\"><meta property=\"og:locale\" content=\"en_IN\"><meta property=\"article:published_time\" content=\"2026-11-30\"><meta property=\"article:modified_time\" content=\"2026-11-30\"><meta property=\"article:author\" content=\"Webx Design Studio\"><meta property=\"article:section\" content=\"Design Careers\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\"><meta name=\"twitter:title\" content=\"Web Designer vs Product UX Designer: Which Career Path Fits You?\"><meta name=\"twitter:description\" content=\"A practical visual guide to choosing between web design and product UX.\"><meta name=\"twitter:image\" content=\"https://webxds.com/assets/images/blogs/web-designer-vs-product-ux-designer-cover.svg\">\n  <link rel=\"icon\" href=\"/assets/images/icons/favicon.webp\" type=\"image/webp\"><link rel=\"apple-touch-icon\" href=\"/assets/images/icons/favicon-180.webp\"><link rel=\"manifest\" href=\"/manifest.json\"><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin><link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap\" rel=\"stylesheet\"><link rel=\"stylesheet\" href=\"/css/style.css?v=20260731-1\"><link rel=\"preload\" href=\"/assets/images/blogs/web-designer-vs-product-ux-designer-cover.svg\" as=\"image\">\n  <script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"Web Designer vs Product UX Designer: Which Career Path Fits You?\",\"description\":\"Compare web designer and product UX designer career paths, core skills, portfolios, everyday work, and a practical way to choose your next design role.\",\"image\":[\"https://webxds.com/assets/images/blogs/web-designer-vs-product-ux-designer-cover.svg\",\"https://webxds.com/assets/images/blogs/web-designer-vs-product-ux-designer-workflow.svg\",\"https://webxds.com/assets/images/blogs/web-designer-vs-product-ux-designer-skills.svg\",\"https://webxds.com/assets/images/blogs/web-designer-vs-product-ux-designer-career-path.svg\"],\"url\":\"https://webxds.com/pages/blogs/web-designer-vs-product-ux-designer-career-paths.html\",\"datePublished\":\"2026-11-30\",\"dateModified\":\"2026-11-30\",\"author\":{\"@type\":\"Organization\",\"name\":\"Webx Design Studio\",\"url\":\"https://webxds.com\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Webx Design Studio\",\"url\":\"https://webxds.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://webxds.com/assets/images/logos/webx-logo.svg\"}},\"keywords\":[\"web designer vs product UX designer\",\"web design career path\",\"product UX designer career\",\"UX designer portfolio\"],\"articleSection\":\"Design Careers\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://webxds.com/pages/blogs/web-designer-vs-product-ux-designer-career-paths.html\"}}</script>\n  <script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://webxds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://webxds.com/pages/blogs/blogs.html\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Web Designer vs Product UX Designer\",\"item\":\"https://webxds.com/pages/blogs/web-designer-vs-product-ux-designer-career-paths.html\"}]}</script>\n  <script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can a web designer become a product UX designer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Web designers already bring visual hierarchy, responsive layout, interface craft and communication. Add research, user flows, usability testing and product thinking through real case studies.\"}},{\"@type\":\"Question\",\"name\":\"Which portfolio is better for an entry-level designer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A focused portfolio of two or three well-explained projects is stronger than many polished screens. Show the brief, constraints, decisions, iterations and the result.\"}},{\"@type\":\"Question\",\"name\":\"Do product UX designers need to code?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Coding is not mandatory for most product UX roles, but understanding responsive behaviour, technical constraints and implementation language helps designers collaborate and make more realistic decisions.\"}}]}</script>\n</head>\n<body>",
+      "templateEnd": "</body>\n</html>\n",
+      "bodyLayout": [
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "static",
+          "html": "<noscript><div style=\"padding:20px;background:#111;color:#fff;text-align:center;font-family:sans-serif\">This website requires JavaScript to function correctly. Please enable JavaScript in your browser settings.</div></noscript>"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "section",
+          "sectionId": "web-designer-vs-product-ux-designer-career-paths-section-d6afb960"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "static",
+          "html": "<main>"
+        },
+        {
+          "type": "static",
+          "html": "\n    "
+        },
+        {
+          "type": "section",
+          "sectionId": "web-designer-vs-product-ux-designer-career-paths-section-b3245bdf"
+        },
+        {
+          "type": "static",
+          "html": "\n    "
+        },
+        {
+          "type": "section",
+          "sectionId": "web-designer-vs-product-ux-designer-career-paths-section-68af746f"
+        },
+        {
+          "type": "static",
+          "html": "\n    "
+        },
+        {
+          "type": "section",
+          "sectionId": "web-designer-vs-product-ux-designer-career-paths-section-dda665c8"
+        },
+        {
+          "type": "static",
+          "html": "\n    "
+        },
+        {
+          "type": "section",
+          "sectionId": "web-designer-vs-product-ux-designer-career-paths-section-a7a086ab"
+        },
+        {
+          "type": "static",
+          "html": "\n    "
+        },
+        {
+          "type": "section",
+          "sectionId": "web-designer-vs-product-ux-designer-career-paths-section-e1ce2643"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "static",
+          "html": "</main>"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "section",
+          "sectionId": "web-designer-vs-product-ux-designer-career-paths-section-6fe6dd50"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "static",
+          "html": "<div class=\"more-menu-overlay\" id=\"moreMenu\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Full navigation menu\"><div class=\"more-menu-inner\"><div class=\"more-menu-left\"><div class=\"more-menu-column\"><a href=\"/\" class=\"more-link\"><span class=\"more-link-label\">Home</span></a><a href=\"/pages/main/work.html\" class=\"more-link\"><span class=\"more-link-label\">Work</span></a><a href=\"/pages/main/services.html\" class=\"more-link\"><span class=\"more-link-label\">Services</span></a><a href=\"/pages/main/faq.html\" class=\"more-link\"><span class=\"more-link-label\">FAQ</span></a></div><div class=\"more-menu-column\"><a href=\"/pages/main/about.html\" class=\"more-link\"><span class=\"more-link-label\">About</span></a><a href=\"/pages/blogs/blogs.html\" class=\"more-link\" aria-current=\"page\"><span class=\"more-link-label\">Blog</span></a><a href=\"/pages/main/contact-page.html\" class=\"more-link\"><span class=\"more-link-label\">Contact</span></a><a href=\"/pages/legal/term-condition.html\" class=\"more-link\"><span class=\"more-link-label\">Term &amp; Conditions</span></a><a href=\"/pages/legal/privacy-policy.html\" class=\"more-link\"><span class=\"more-link-label\">Privacy Policy</span></a></div></div><aside class=\"more-menu-right\"><div class=\"more-cta-content\"><h2 class=\"more-cta-title\">Let's create<br>experiences<br>together.</h2><p class=\"more-cta-sub\">We value our connection and want to create lasting memories.</p><a href=\"/pages/main/contact-page.html\" class=\"more-cta-button\"><span>CONTACT US</span><svg width=\"18\" height=\"18\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M3 13L13 3M13 3H5M13 3V11\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></div></aside></div></div>"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "static",
+          "html": "<button class=\"scroll-to-top\" id=\"scrollToTop\" aria-label=\"Scroll to top of page\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" aria-hidden=\"true\"><path d=\"M10 15V5M10 5L5 10M10 5L15 10\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "section",
+          "sectionId": "web-designer-vs-product-ux-designer-career-paths-section-4cf11291"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "static",
+          "html": "<script src=\"/js/related-blogs.js\"></script>"
+        },
+        {
+          "type": "static",
+          "html": "<script src=\"/js/script.js?v=20260731-1\"></script>"
+        },
+        {
+          "type": "static",
+          "html": "<script src=\"/js/blog-meta.js?v=20260824-3\"></script>"
+        },
+        {
+          "type": "static",
+          "html": "<script src=\"/js/cta-phone-override.js?v=3\"></script>"
+        },
+        {
+          "type": "static",
+          "html": "<script>!function(){var u=encodeURIComponent(window.location.href),t=encodeURIComponent(document.title);document.getElementById('share-linkedin').href='https://www.linkedin.com/sharing/share-offsite/?url='+u;document.getElementById('share-facebook').href='https://www.facebook.com/sharer/sharer.php?u='+u;document.getElementById('share-twitter').href='https://twitter.com/intent/tweet?url='+u+'&text='+t}();if('serviceWorker'in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(err){console.warn('Service worker registration failed:',err)})})</script>"
+        },
+        {
+          "type": "static",
+          "html": "\n"
+        }
+      ],
+      "sections": [
+        {
+          "id": "web-designer-vs-product-ux-designer-career-paths-section-d6afb960",
+          "label": "Blog page header",
+          "enabled": true,
+          "html": "<header><section class=\"blog-hero-section\" aria-label=\"Blog page header\"><nav class=\"home-navbar\" aria-label=\"Main navigation\"><div class=\"home-nav-container\"><div class=\"home-logo\"><a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio - Go to homepage\"><img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" width=\"140\" height=\"40\" loading=\"eager\"></a></div><a href=\"/pages/main/contact-page.html\" class=\"home-contact-btn\"><span>CONTACT US</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M3 13L13 3M13 3H5M13 3V11\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></div></nav></section></header>"
+        },
+        {
+          "id": "web-designer-vs-product-ux-designer-career-paths-section-b3245bdf",
+          "label": "Breadcrumb",
+          "enabled": true,
+          "html": "<section class=\"breadcrumb-section\" aria-label=\"Breadcrumb\"><div class=\"breadcrumb-container\"><nav class=\"breadcrumb-nav\" aria-label=\"Breadcrumb\"><a href=\"/\" class=\"breadcrumb-link\">Home</a><span class=\"breadcrumb-separator\" aria-hidden=\"true\">›</span><a href=\"/pages/blogs/blogs.html\" class=\"breadcrumb-link\">Blog</a><span class=\"breadcrumb-separator\" aria-hidden=\"true\">›</span><span class=\"breadcrumb-current\" aria-current=\"page\">Web Designer vs Product UX Designer</span></nav></div></section>"
+        },
+        {
+          "id": "web-designer-vs-product-ux-designer-career-paths-section-68af746f",
+          "label": "Blog article featured image",
+          "enabled": true,
+          "html": "<section class=\"blog-detail-hero\" aria-label=\"Blog article featured image\"><div class=\"blog-hero-image-container\"><img src=\"/assets/images/blogs/web-designer-vs-product-ux-designer-cover.svg\" alt=\"Web designer versus product UX designer career paths\" class=\"blog-hero-image\" width=\"1200\" height=\"630\" loading=\"eager\"><div class=\"squiggle squiggle-1\" aria-hidden=\"true\"></div><div class=\"squiggle squiggle-2\" aria-hidden=\"true\"></div><div class=\"squiggle squiggle-3\" aria-hidden=\"true\"></div></div></section>"
+        },
+        {
+          "id": "web-designer-vs-product-ux-designer-career-paths-section-dda665c8",
+          "label": "Blog article content",
+          "enabled": true,
+          "html": "<section class=\"blog-detail-content\" aria-label=\"Blog article content\"><div class=\"blog-content-container\">\n      <header class=\"blog-header\"><h1 class=\"blog-title\">Web Designer vs Product UX Designer: Which Career Path Fits You?</h1><div class=\"blog-tags-date-row\"><div class=\"blog-tags\" aria-label=\"Article tags\"><span class=\"blog-tag\">design careers</span><span class=\"blog-tag\">web design</span><span class=\"blog-tag\">product UX</span><span class=\"blog-tag\">design portfolio</span></div><time class=\"blog-date\" datetime=\"2026-11-30\">Date: 30 Nov 26</time></div><p class=\"blog-byline\" data-blog-path=\"/pages/blogs/web-designer-vs-product-ux-designer-career-paths.html\"><span class=\"blog-author\">By Webx Design Studio</span><span class=\"blog-meta-separator\" aria-hidden=\"true\">•</span><span class=\"blog-view-count\" aria-live=\"polite\">0 views</span></p><div class=\"blog-social-share\" aria-label=\"Share this article\"><a href=\"#\" class=\"blog-social-icon\" aria-label=\"Share on LinkedIn\" id=\"share-linkedin\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/assets/images/icons/linkedin-icon.svg\" alt=\"LinkedIn\" width=\"24\" height=\"24\" loading=\"lazy\"></a><a href=\"#\" class=\"blog-social-icon\" aria-label=\"Share on Facebook\" id=\"share-facebook\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/assets/images/icons/facebook-icon.svg\" alt=\"Facebook\" width=\"24\" height=\"24\" loading=\"lazy\"></a><a href=\"#\" class=\"blog-social-icon\" aria-label=\"Share on X\" id=\"share-twitter\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/assets/images/icons/twitter-icon.svg\" alt=\"X\" width=\"24\" height=\"24\" loading=\"lazy\"></a></div></header>\n      <article class=\"blog-article\" itemscope itemtype=\"https://schema.org/BlogPosting\"><meta itemprop=\"headline\" content=\"Web Designer vs Product UX Designer: Which Career Path Fits You?\"><meta itemprop=\"datePublished\" content=\"2026-11-30\">\n        <p class=\"blog-intro\">Web design and product UX design share a love of clear screens, thoughtful interactions and strong visual judgement. But the work feels different once the project begins: one often shapes a focused brand or marketing journey; the other helps a product become more useful over time.</p>\n        <p class=\"blog-intro\">The best choice is not about finding the more impressive title. It is about finding the kind of problems, pace and collaboration that gives you energy. Use this guide to compare both paths—and build a portfolio that keeps your options open.</p>\n        <nav class=\"blog-toc\" aria-label=\"On this page\"><h2>In this guide</h2><ol><li><a href=\"#quick-answer\">The quick distinction</a></li><li><a href=\"#daily-work\">What the day-to-day work looks like</a></li><li><a href=\"#skills\">Skills that transfer—and skills to add</a></li><li><a href=\"#portfolio\">What each portfolio should prove</a></li><li><a href=\"#choose\">How to choose your next step</a></li><li><a href=\"#first-90-days\">A practical 90-day plan</a></li></ol></nav>\n        <section class=\"blog-page-section\" aria-labelledby=\"quick-answer\"><h2 class=\"section-heading\" id=\"quick-answer\">The Quick Distinction: A Journey vs a Product</h2><p class=\"section-text\">A web designer commonly works on websites, landing pages, portfolios, commerce and editorial experiences. The design needs to express a brand quickly, guide visitors to useful content and make a next action easy. The finished site may evolve, but it usually has a defined set of pages and conversion goals.</p><p class=\"section-text\">A product UX designer commonly works inside a living application: a tool, platform or service people return to. The questions stretch beyond a single screen: What is the user trying to achieve? Where do they get stuck? What must the system remember? How will the team learn whether the new flow helped?</p></section>\n        <aside class=\"blog-callout\"><h2>Keep this in mind</h2><p>Job titles overlap. A great web designer can use UX research; a great product UX designer needs visual craft. Look at the actual work, team and customer problem—not only the title.</p></aside>\n        <section class=\"blog-page-section\" aria-labelledby=\"daily-work\"><h2 class=\"section-heading\" id=\"daily-work\">How the Work Moves from Brief to Outcome</h2><p class=\"section-text\">Both paths involve exploration, critique and iteration. The difference is where most of the attention goes. Web design tends to move from message and page hierarchy toward responsive expression. Product UX tends to move from customer behaviour and flows toward validation and ongoing improvement.</p><figure class=\"blog-inline-visual\"><img src=\"/assets/images/blogs/web-designer-vs-product-ux-designer-workflow.svg\" alt=\"Comparison of web designer and product UX designer workflows\" width=\"1536\" height=\"900\" loading=\"lazy\"><figcaption>Web design often concentrates the experience; product UX keeps learning after release.</figcaption></figure><ul class=\"section-list\"><li><strong style=\"color:#fff\">Web designer:</strong> makes the offer understandable, gives the brand a memorable visual system and helps visitors move with confidence.</li><li><strong style=\"color:#fff\">Product UX designer:</strong> turns a messy customer need into a repeatable task flow, working with product, engineering and research partners.</li><li><strong style=\"color:#fff\">Both:</strong> balance constraints, explain decisions clearly, and make a complex thing feel simpler.</li></ul></section>\n        <section class=\"blog-page-section\" aria-labelledby=\"skills\"><h2 class=\"section-heading\" id=\"skills\">Build a Shared Core, Then Pick a Stretch Area</h2><p class=\"section-text\">If you are early in your career, do not treat these as separate worlds. Start with transferable fundamentals: typography, composition, interaction states, responsive behaviour, accessibility and clear storytelling. Then deliberately practise the skills that your preferred path asks for most often.</p><figure class=\"blog-inline-visual\"><img src=\"/assets/images/blogs/web-designer-vs-product-ux-designer-skills.svg\" alt=\"Shared skills and specialist skills for web design and product UX careers\" width=\"1536\" height=\"900\" loading=\"lazy\"><figcaption>A T-shaped skill set lets you contribute with depth while collaborating across the wider design process.</figcaption></figure><p class=\"section-text\">For web design, stretch into content strategy, brand systems, motion, conversion-focused layouts and production-ready responsive detail. For product UX, stretch into interviewing, task analysis, information architecture, prototyping, testing and reading product signals with your team.</p></section>\n        <section class=\"blog-page-section\" aria-labelledby=\"portfolio\"><h2 class=\"section-heading\" id=\"portfolio\">What a Strong Portfolio Should Prove</h2><p class=\"section-text\">Hiring teams do not need a gallery of final screens alone. They need evidence that you can make good decisions with a real goal, imperfect information and constraints. Choose fewer projects and give each one a clear narrative.</p><div class=\"wcag-checklist\"><h2>Include these in every case study</h2><ul><li><strong>The starting point:</strong> the audience, business or customer problem, and project constraints.</li><li><strong>Your role:</strong> what you owned, who you worked with and what you had to decide.</li><li><strong>Your process:</strong> sketches, alternatives, feedback or research—not as decoration, but to explain a turning point.</li><li><strong>The final experience:</strong> the essential responsive screens or key task flow, shown in context.</li><li><strong>What changed:</strong> the lesson, result or next experiment. Be honest when a project has not yet shipped.</li></ul></div><p class=\"section-text\">For a web case study, make the message, hierarchy and before-and-after journey legible. For a product case study, show how you narrowed the problem, mapped the flow and validated an assumption. In both, clarity is more valuable than theatrics.</p></section>\n        <section class=\"blog-page-section\" aria-labelledby=\"choose\"><h2 class=\"section-heading\" id=\"choose\">Choose by Doing, Not by Overthinking</h2><p class=\"section-text\">You can learn a surprising amount from one self-directed project. Reimagine a local business website if you want to test the web path. Rework a frustrating workflow in an everyday app if you want to test product UX. Give each project a simple brief, time limit and a few people to critique it.</p><figure class=\"blog-inline-visual\"><img src=\"/assets/images/blogs/web-designer-vs-product-ux-designer-career-path.svg\" alt=\"Decision guide for choosing between web design and product UX design career paths\" width=\"1536\" height=\"900\" loading=\"lazy\"><figcaption>The project you choose next can reveal more about fit than weeks of reading job descriptions.</figcaption></figure></section>\n        <section class=\"blog-page-section\" aria-labelledby=\"first-90-days\"><h2 class=\"section-heading\" id=\"first-90-days\">A Practical 90-Day Career Sprint</h2><p class=\"section-text\">Use the next three months to create momentum rather than waiting for the perfect course or first role.</p><ul class=\"section-list\"><li><strong style=\"color:#fff\">Days 1–30:</strong> audit five job descriptions that genuinely interest you. Highlight the repeated problems and skills, then choose one portfolio project with a focused brief.</li><li><strong style=\"color:#fff\">Days 31–60:</strong> make the work visible. Share a low-fidelity concept with peers, collect critique and document what changed because of it.</li><li><strong style=\"color:#fff\">Days 61–90:</strong> turn the project into a concise case study. Update your introduction, ask for feedback from working designers and apply or reach out with a specific point of view.</li></ul><p class=\"section-text\">The aim is not to become finished in 90 days. It is to develop a repeatable habit: observe, make, explain, improve. That habit travels with you whether your next title says web designer, UX designer, product designer or something in between.</p></section>\n        <section class=\"blog-page-section\" aria-labelledby=\"final-thoughts\"><h2 class=\"section-heading\" id=\"final-thoughts\">The Best Path Is the One You Can Keep Practising</h2><p class=\"section-text\">Choose web design if you are energised by brand expression, stories and making a visitor’s first impression feel immediate. Choose product UX if you enjoy unpicking behaviour, reducing friction and improving a system through evidence. Keep learning from both—the strongest designers do.</p></section>\n        <section class=\"blog-faq\" aria-labelledby=\"faq-title\"><h2 id=\"faq-title\">Frequently asked questions</h2><details><summary>Can a web designer become a product UX designer?</summary><p>Yes. Start with the strengths you already have, then create product-style case studies that show research, task flows, testing and iteration. You do not need to erase your visual-design background to move into product work.</p></details><details><summary>Which portfolio is stronger for an entry-level designer?</summary><p>Two or three focused projects with clear thinking are stronger than a large collection of unexplained final screens. Make the goal, decisions, feedback and outcome easy to follow.</p></details><details><summary>Do product UX designers need to code?</summary><p>Most roles do not require coding, but knowing how responsive interfaces and technical constraints work makes collaboration easier and improves the realism of your designs.</p></details></section>\n      </article>\n    </div></section>"
+        },
+        {
+          "id": "web-designer-vs-product-ux-designer-career-paths-section-a7a086ab",
+          "label": "Related blogs",
+          "enabled": true,
+          "html": "<section class=\"related-blogs-section\" data-current=\"web-designer-vs-product-ux-designer-career-paths\" aria-label=\"Related blogs\"></section>"
+        },
+        {
+          "id": "web-designer-vs-product-ux-designer-career-paths-section-e1ce2643",
+          "label": "Call to action - start your project",
+          "enabled": true,
+          "html": "<section class=\"cta-banner-section\" aria-label=\"Call to action - start your project\"><div class=\"cta-banner-content\"><h2 class=\"cta-banner-title\">Need a design partner who thinks beyond the screen?</h2><a href=\"/pages/main/contact-page.html\" class=\"cta-banner-button\"><span>START YOUR PROJECT</span><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17L17 7M17 7H7M17 7V17\"/></svg></a></div></section>"
+        },
+        {
+          "id": "web-designer-vs-product-ux-designer-career-paths-section-6fe6dd50",
+          "label": "Site footer",
+          "enabled": true,
+          "html": "<footer class=\"footer-section animate-section\" aria-label=\"Site footer\"><div class=\"footer-container\"><div class=\"footer-top animate-fade-in\"><div class=\"footer-logo\"><img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"footer-logo-img\" width=\"140\" height=\"40\" loading=\"lazy\"></div><div class=\"footer-social\"><a href=\"https://www.linkedin.com/in/piyushgohil8889\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"social-icon\" aria-label=\"Webx Design Studio on LinkedIn\"><img src=\"/assets/images/icons/linkedin-icon.webp\" alt=\"LinkedIn\" class=\"social-icon-img\" width=\"24\" height=\"24\" loading=\"lazy\"></a><a href=\"https://dribbble.com/desinger8889\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"social-icon\" aria-label=\"Webx Design Studio on Dribbble\"><img src=\"/assets/images/icons/dribbble-icon.webp\" alt=\"Dribbble\" class=\"social-icon-img\" width=\"24\" height=\"24\" loading=\"lazy\"></a><a href=\"https://www.behance.net/Piyushgohil8889\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"social-icon\" aria-label=\"Webx Design Studio on Behance\"><img src=\"/assets/images/icons/behance-icon.webp\" alt=\"Behance\" class=\"social-icon-img\" width=\"24\" height=\"24\" loading=\"lazy\"></a></div></div><div class=\"footer-section-block animate-slide-up\"><h3 class=\"footer-heading\">Services<button class=\"footer-toggle\" aria-label=\"Toggle Services menu\" aria-expanded=\"false\"><span class=\"accordion-arrow-circle\"><svg class=\"arrow-svg\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path d=\"M5 12H19M19 12L12 5M19 12L12 19\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span></button></h3><div class=\"footer-links\"><a href=\"/pages/main/services.html\">UI/UX Design</a><a href=\"/pages/main/services.html\">Web Design</a><a href=\"/pages/main/services.html\">App Design</a><a href=\"/pages/main/services.html\">Marketing Emailer</a><a href=\"/pages/main/services.html\">Social Media</a><a href=\"/pages/main/services.html\">Brand Identity</a></div></div><div class=\"footer-section-block animate-slide-up\"><h3 class=\"footer-heading\">Company<button class=\"footer-toggle\" aria-label=\"Toggle Company menu\" aria-expanded=\"false\"><span class=\"accordion-arrow-circle\"><svg class=\"arrow-svg\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path d=\"M5 12H19M19 12L12 5M19 12L12 19\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span></button></h3><div class=\"footer-links\"><a href=\"/pages/main/about.html\">About</a><a href=\"/pages/main/work.html\">Our Work</a><a href=\"/pages/blogs/blogs.html\">Blog</a><a href=\"/pages/main/faq.html\">FAQ</a><a href=\"/pages/main/contact-page.html\">Contact</a></div></div><div class=\"footer-section-block animate-slide-up\"><h3 class=\"footer-heading\">Legal<button class=\"footer-toggle\" aria-label=\"Toggle Legal menu\" aria-expanded=\"false\"><span class=\"accordion-arrow-circle\"><svg class=\"arrow-svg\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path d=\"M5 12H19M19 12L12 5M19 12L12 19\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span></button></h3><div class=\"footer-links\"><a href=\"/pages/legal/privacy-policy.html\">Privacy Policy</a><a href=\"/pages/legal/term-condition.html\">Terms &amp; Conditions</a></div></div></div></footer>"
+        },
+        {
+          "id": "web-designer-vs-product-ux-designer-career-paths-section-4cf11291",
+          "label": "Bottom navigation",
+          "enabled": true,
+          "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\"><div class=\"bottom-nav-logo\"><a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio - Go to homepage\"><img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\"><img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\" loading=\"lazy\"></a></div><div class=\"bottom-nav-container\"><a href=\"/\" class=\"nav-item\"><img src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"><span class=\"nav-label\">Home</span></a><a href=\"/pages/main/work.html\" class=\"nav-item\"><img src=\"/assets/images/others/work.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"><span class=\"nav-label\">Work</span></a><a href=\"/pages/main/services.html\" class=\"nav-item\"><img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"><span class=\"nav-label\">Services</span></a><a href=\"/pages/main/about.html\" class=\"nav-item\"><img src=\"/assets/images/others/about.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"><span class=\"nav-label\">About</span></a><a href=\"/pages/main/contact-page.html\" class=\"nav-item\"><img src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"><span class=\"nav-label\">Contact</span></a><button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\" aria-controls=\"moreMenu\"><svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/><line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/></svg><span class=\"nav-label\">More</span></button></div></nav>"
+        }
+      ],
+      "updatedAt": "2026-11-30T03:55:51.027Z"
     }
   },
   "services": [],
   "leads": [],
   "tracking": {
     "sessions": [
+      {
+        "id": "sess-26bdb4d0ec9281a22aa42b45",
+        "visitorId": "8802e780-94a5-4bf9-be68-97faa0dcb2f7",
+        "createdAt": "2026-11-30T04:08:51.821Z",
+        "lastSeenAt": "2026-11-30T04:13:07.785Z",
+        "currentPage": "web-designer-vs-product-ux-designer-career-paths",
+        "path": "/blogs/web-designer-vs-product-ux-designer-career-paths",
+        "referrer": "http://localhost:3000/blogs",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 255,
+        "scrollDepth": 90,
+        "eventCount": 1,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
+      {
+        "id": "sess-7f0f20850af4a81a22aa4202e",
+        "visitorId": "8802e780-94a5-4bf9-be68-97faa0dcb2f7",
+        "createdAt": "2026-11-30T04:08:48.986Z",
+        "lastSeenAt": "2026-11-30T04:08:48.986Z",
+        "currentPage": "web-designer-vs-product-ux-designer-career-paths",
+        "path": "/blogs/web-designer-vs-product-ux-designer-career-paths",
+        "referrer": "http://localhost:3000/blogs",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 0,
+        "scrollDepth": 0,
+        "eventCount": 0,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
+      {
+        "id": "sess-ff867220b988a81a22aa40266",
+        "visitorId": "8802e780-94a5-4bf9-be68-97faa0dcb2f7",
+        "createdAt": "2026-11-30T04:08:41.364Z",
+        "lastSeenAt": "2026-11-30T04:08:48.879Z",
+        "currentPage": "blogs",
+        "path": "/blogs",
+        "referrer": "http://localhost:3000/",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 0,
+        "scrollDepth": 0,
+        "eventCount": 1,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
+      {
+        "id": "sess-c54b63598768881a22aa3f9f9",
+        "visitorId": "8802e780-94a5-4bf9-be68-97faa0dcb2f7",
+        "createdAt": "2026-11-30T04:08:39.195Z",
+        "lastSeenAt": "2026-11-30T04:08:39.195Z",
+        "currentPage": "blogs",
+        "path": "/blogs",
+        "referrer": "http://localhost:3000/",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 0,
+        "scrollDepth": 0,
+        "eventCount": 0,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
+      {
+        "id": "sess-80521e076fff21a22aa3e893",
+        "visitorId": "8802e780-94a5-4bf9-be68-97faa0dcb2f7",
+        "createdAt": "2026-11-30T04:08:34.743Z",
+        "lastSeenAt": "2026-11-30T04:08:34.743Z",
+        "currentPage": "web-designer-vs-product-ux-designer-career-paths",
+        "path": "/blogs/web-designer-vs-product-ux-designer-career-paths",
+        "referrer": "http://localhost:3000/blogs",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 0,
+        "scrollDepth": 0,
+        "eventCount": 0,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
+      {
+        "id": "sess-e1f049f7fac0181a22a98b7ec",
+        "visitorId": "8802e780-94a5-4bf9-be68-97faa0dcb2f7",
+        "createdAt": "2026-11-30T03:56:21.469Z",
+        "lastSeenAt": "2026-11-30T04:08:32.409Z",
+        "currentPage": "web-designer-vs-product-ux-designer-career-paths",
+        "path": "/blogs/web-designer-vs-product-ux-designer-career-paths",
+        "referrer": "http://localhost:3000/blogs",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 450,
+        "scrollDepth": 90,
+        "eventCount": 0,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
+      {
+        "id": "sess-cf6b818d32c7b1a22a985477",
+        "visitorId": "8802e780-94a5-4bf9-be68-97faa0dcb2f7",
+        "createdAt": "2026-11-30T03:55:55.924Z",
+        "lastSeenAt": "2026-11-30T03:56:21.199Z",
+        "currentPage": "blogs",
+        "path": "/blogs",
+        "referrer": "http://localhost:3000/",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 15,
+        "scrollDepth": 2,
+        "eventCount": 1,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
+      {
+        "id": "sess-e6b272991b95a81a22a9840f0",
+        "visitorId": "8802e780-94a5-4bf9-be68-97faa0dcb2f7",
+        "createdAt": "2026-11-30T03:55:50.998Z",
+        "lastSeenAt": "2026-11-30T03:55:55.827Z",
+        "currentPage": "home",
+        "path": "/",
+        "referrer": "Direct",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 0,
+        "scrollDepth": 0,
+        "eventCount": 2,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
       {
         "id": "sess-02375d5c86c8e81a21608d365",
         "visitorId": "4fe30742-0886-496f-b4f5-3a1e627e724c",
@@ -11330,369 +11702,54 @@
         "pageViews": 1,
         "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
         "ip": "1::*"
-      },
-      {
-        "id": "sess-7a66fbfe9dcb1a1fc4b0db8",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:08:59.670Z",
-        "lastSeenAt": "2026-11-21T04:14:15.162Z",
-        "currentPage": "home",
-        "path": "/",
-        "referrer": "http://localhost:3000/work/morphico",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 315,
-        "scrollDepth": 51,
-        "eventCount": 0,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-c87405db6734781a1fc4abca2",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:08:38.855Z",
-        "lastSeenAt": "2026-11-21T04:08:59.440Z",
-        "currentPage": "morphico",
-        "path": "/work/morphico",
-        "referrer": "http://localhost:3000/work",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 15,
-        "scrollDepth": 99,
-        "eventCount": 1,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-d6e2ee94b52df1a1fc4aaa5e",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:08:34.183Z",
-        "lastSeenAt": "2026-11-21T04:08:38.730Z",
-        "currentPage": "work",
-        "path": "/work",
-        "referrer": "http://localhost:3000/blogs/impact-ai-modern-ui-ux-design-workflow",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 1,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-b70888e0dc641a1fc4a8679",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:08:24.980Z",
-        "lastSeenAt": "2026-11-21T04:08:34.092Z",
-        "currentPage": "impact-ai-modern-ui-ux-design-workflow",
-        "path": "/blogs/impact-ai-modern-ui-ux-design-workflow",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 6,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-719016f9487c1a1fc4a57e3",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:08:13.070Z",
-        "lastSeenAt": "2026-11-21T04:08:24.882Z",
-        "currentPage": "blogs",
-        "path": "/blogs",
-        "referrer": "http://localhost:3000/",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 1,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-60b6ec94d650d1a1fc4a2cce",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:08:02.099Z",
-        "lastSeenAt": "2026-11-21T04:08:12.964Z",
-        "currentPage": "home",
-        "path": "/",
-        "referrer": "http://localhost:3000/",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 2,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-a63567e738e381a1fc49c460",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:07:35.368Z",
-        "lastSeenAt": "2026-11-21T04:08:01.808Z",
-        "currentPage": "home",
-        "path": "/",
-        "referrer": "http://localhost:3000/blogs/impact-ai-modern-ui-ux-design-workflow",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 15,
-        "scrollDepth": 81,
-        "eventCount": 6,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-0bfacb73242e581a1fc478212",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:05:07.261Z",
-        "lastSeenAt": "2026-11-21T04:07:35.046Z",
-        "currentPage": "impact-ai-modern-ui-ux-design-workflow",
-        "path": "/blogs/impact-ai-modern-ui-ux-design-workflow",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 135,
-        "scrollDepth": 100,
-        "eventCount": 3,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-c744a394a808f1a1fc4767a7",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:05:00.527Z",
-        "lastSeenAt": "2026-11-21T04:05:00.527Z",
-        "currentPage": "designing-premium-pricing-pages-that-sell",
-        "path": "/blogs/designing-premium-pricing-pages-that-sell",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 0,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-5edb2bf4b258481a1fc47523f",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:04:55.017Z",
-        "lastSeenAt": "2026-11-21T04:04:55.017Z",
-        "currentPage": "ux-design-strategies-ai-powered-applications",
-        "path": "/blogs/ux-design-strategies-ai-powered-applications",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 0,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-4b5b6ed575ee881a1fc47447c",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:04:51.493Z",
-        "lastSeenAt": "2026-11-21T04:05:07.165Z",
-        "currentPage": "blogs",
-        "path": "/blogs",
-        "referrer": "http://localhost:3000/",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 15,
-        "scrollDepth": 22,
-        "eventCount": 3,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-f1dac32629b7981a1fc473640",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:04:47.851Z",
-        "lastSeenAt": "2026-11-21T04:04:47.851Z",
-        "currentPage": "impact-ai-modern-ui-ux-design-workflow",
-        "path": "/blogs/impact-ai-modern-ui-ux-design-workflow",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 0,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-bb1628e6f11c41a1fc457053",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:02:51.697Z",
-        "lastSeenAt": "2026-11-21T04:04:36.681Z",
-        "currentPage": "impact-ai-modern-ui-ux-design-workflow",
-        "path": "/blogs/impact-ai-modern-ui-ux-design-workflow",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 105,
-        "scrollDepth": 84,
-        "eventCount": 0,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-b46d083e30efb1a1fc452ddf",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:02:34.626Z",
-        "lastSeenAt": "2026-11-21T04:04:47.730Z",
-        "currentPage": "blogs",
-        "path": "/blogs",
-        "referrer": "http://localhost:3000/",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 30,
-        "scrollDepth": 6,
-        "eventCount": 2,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-c0752c379ebce1a1fc45194e",
-        "visitorId": "ea879dde-72ca-48f7-9a32-2a7eb756ae5a",
-        "createdAt": "2026-11-21T04:02:29.380Z",
-        "lastSeenAt": "2026-11-21T04:02:34.503Z",
-        "currentPage": "home",
-        "path": "/",
-        "referrer": "Direct",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 2,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-2c4b7ce765a141a1f714f32a",
-        "visitorId": "eae142b3-f710-4c19-856f-0b2b77ec0517",
-        "createdAt": "2026-11-20T03:51:47.799Z",
-        "lastSeenAt": "2026-11-20T04:08:03.760Z",
-        "currentPage": "how-to-modernize-outdated-design-system",
-        "path": "/blogs/how-to-modernize-outdated-design-system",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 480,
-        "scrollDepth": 89,
-        "eventCount": 0,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-ffce46b01b2eb81a1f714dac2",
-        "visitorId": "eae142b3-f710-4c19-856f-0b2b77ec0517",
-        "createdAt": "2026-11-20T03:51:41.555Z",
-        "lastSeenAt": "2026-11-20T03:51:47.572Z",
-        "currentPage": "blogs",
-        "path": "/blogs",
-        "referrer": "http://localhost:3000/",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 1,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-75a6f6fa78d9c81a1f714c5ae",
-        "visitorId": "eae142b3-f710-4c19-856f-0b2b77ec0517",
-        "createdAt": "2026-11-20T03:51:36.198Z",
-        "lastSeenAt": "2026-11-20T03:51:41.404Z",
-        "currentPage": "home",
-        "path": "/",
-        "referrer": "Direct",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 2,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-        "ip": "1::*"
       }
     ],
     "events": [
+      {
+        "id": "evt-d2c32ac8",
+        "sessionId": "sess-26bdb4d0ec9281a22aa42b45",
+        "page": "web-designer-vs-product-ux-designer-career-paths",
+        "type": "click",
+        "target": "a",
+        "text": "What the day-to-day work looks like",
+        "createdAt": "2026-11-30T04:11:04.992Z"
+      },
+      {
+        "id": "evt-69217509",
+        "sessionId": "sess-ff867220b988a81a22aa40266",
+        "page": "blogs",
+        "type": "click",
+        "target": "a.blog-read-more",
+        "text": "READ MORE",
+        "createdAt": "2026-11-30T04:08:48.879Z"
+      },
+      {
+        "id": "evt-1c29360a",
+        "sessionId": "sess-cf6b818d32c7b1a22a985477",
+        "page": "blogs",
+        "type": "click",
+        "target": "a.blog-read-more",
+        "text": "READ MORE",
+        "createdAt": "2026-11-30T03:56:21.199Z"
+      },
+      {
+        "id": "evt-055c127c",
+        "sessionId": "sess-e6b272991b95a81a22a9840f0",
+        "page": "home",
+        "type": "click",
+        "target": "a.more-link",
+        "text": "Blog",
+        "createdAt": "2026-11-30T03:55:55.827Z"
+      },
+      {
+        "id": "evt-bc890d4a",
+        "sessionId": "sess-e6b272991b95a81a22a9840f0",
+        "page": "home",
+        "type": "click",
+        "target": "button.nav-item.more-toggle",
+        "text": "More",
+        "createdAt": "2026-11-30T03:55:53.005Z"
+      },
       {
         "id": "evt-0ef4264a",
         "sessionId": "sess-b5602376c12ab1a21608a4c2",
@@ -16147,51 +16204,6 @@
         "target": "button.cta-project-service-option",
         "text": "UI/UX Design",
         "createdAt": "2026-08-14T05:34:57.816Z"
-      },
-      {
-        "id": "evt-cf6bb7a3",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "button.cta-project-button",
-        "text": "CONTINUE",
-        "createdAt": "2026-08-14T05:34:56.801Z"
-      },
-      {
-        "id": "evt-95019efd",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "input",
-        "text": "",
-        "createdAt": "2026-08-14T05:34:55.265Z"
-      },
-      {
-        "id": "evt-3f15c5bc",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "button.cta-project-button",
-        "text": "CONTINUE",
-        "createdAt": "2026-08-14T05:34:53.303Z"
-      },
-      {
-        "id": "evt-1957a9c2",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "input.cta-project-input",
-        "text": "[masked]",
-        "createdAt": "2026-08-14T05:34:51.064Z"
-      },
-      {
-        "id": "evt-7484816b",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "button.cta-project-button",
-        "text": "CONTINUE",
-        "createdAt": "2026-08-14T05:34:50.313Z"
       }
     ],
     "replays": []
@@ -17049,6 +17061,31 @@
       "sections": []
     },
     {
+      "id": "blog-web-designer-vs-product-ux-designer-career-paths-webx-design-studio",
+      "title": "Web Designer vs Product UX Designer: Career Paths | Webx Design Studio",
+      "slug": "web-designer-vs-product-ux-designer-career-paths",
+      "metaTitle": "Web Designer vs Product UX Designer: Career Paths | Webx Design Studio | Webx Design Studio",
+      "metaDescription": "Compare web designer and product UX designer career paths, core skills, portfolios, everyday work, and a practical way to choose your next design role.",
+      "image": "/assets/images/blogs/web-designer-vs-product-ux-designer-cover.svg",
+      "imageAlt": "Web designer versus product UX designer career paths",
+      "dateValue": "2026-11-30",
+      "dateLabel": "Date: 30 Nov 26",
+      "excerpt": "Compare web designer and product UX designer career paths, core skills, portfolios, everyday work, and a practical way to choose your next design role.",
+      "intro": "",
+      "author": "Webx Design Studio",
+      "tags": [
+        "web designer vs product UX designer",
+        "web design career path",
+        "product UX designer career",
+        "UX designer portfolio",
+        "product design skills"
+      ],
+      "keywords": [],
+      "status": "published",
+      "url": "/pages/blogs/web-designer-vs-product-ux-designer-career-paths.html",
+      "sections": []
+    },
+    {
       "id": "blog-10-signs-it-s-time-to-redesign-your-website-in-2026-full-redesign-checklist-webx-design-studio",
       "title": "10 Signs It's Time to Redesign Your Website in 2026 (+ Full Redesign Checklist) | Webx Design Studio",
       "slug": "website-redesign-checklist-2026",
@@ -17073,6 +17110,54 @@
     }
   ],
   "activity": [
+    {
+      "id": "act-ab0f23b2",
+      "type": "visitor",
+      "message": "Visitor opened web-designer-vs-product-ux-designer-career-paths",
+      "createdAt": "2026-11-30T04:08:51.856Z"
+    },
+    {
+      "id": "act-e5d978fd",
+      "type": "visitor",
+      "message": "Visitor opened web-designer-vs-product-ux-designer-career-paths",
+      "createdAt": "2026-11-30T04:08:49.022Z"
+    },
+    {
+      "id": "act-f5684ae7",
+      "type": "visitor",
+      "message": "Visitor opened blogs",
+      "createdAt": "2026-11-30T04:08:41.471Z"
+    },
+    {
+      "id": "act-1ae0f63a",
+      "type": "visitor",
+      "message": "Visitor opened blogs",
+      "createdAt": "2026-11-30T04:08:39.222Z"
+    },
+    {
+      "id": "act-b1b2b6a3",
+      "type": "visitor",
+      "message": "Visitor opened web-designer-vs-product-ux-designer-career-paths",
+      "createdAt": "2026-11-30T04:08:34.772Z"
+    },
+    {
+      "id": "act-7917649c",
+      "type": "visitor",
+      "message": "Visitor opened web-designer-vs-product-ux-designer-career-paths",
+      "createdAt": "2026-11-30T03:56:21.504Z"
+    },
+    {
+      "id": "act-57ebcb82",
+      "type": "visitor",
+      "message": "Visitor opened blogs",
+      "createdAt": "2026-11-30T03:55:55.953Z"
+    },
+    {
+      "id": "act-ecaed0f0",
+      "type": "visitor",
+      "message": "Visitor opened home",
+      "createdAt": "2026-11-30T03:55:51.027Z"
+    },
     {
       "id": "act-d4b15b39",
       "type": "visitor",
@@ -17384,54 +17469,6 @@
       "type": "visitor",
       "message": "Visitor opened creating-user-centric-lead-magnets-professional-studios",
       "createdAt": "2026-11-04T05:03:58.823Z"
-    },
-    {
-      "id": "act-202f8b2b",
-      "type": "visitor",
-      "message": "Visitor opened creating-user-centric-lead-magnets-professional-studios",
-      "createdAt": "2026-11-04T05:03:37.929Z"
-    },
-    {
-      "id": "act-f4e97ada",
-      "type": "visitor",
-      "message": "Visitor opened blogs",
-      "createdAt": "2026-11-04T05:03:23.703Z"
-    },
-    {
-      "id": "act-0f160ea4",
-      "type": "visitor",
-      "message": "Visitor opened blogs",
-      "createdAt": "2026-11-04T04:58:33.245Z"
-    },
-    {
-      "id": "act-9ba1b107",
-      "type": "visitor",
-      "message": "Visitor opened blogs",
-      "createdAt": "2026-11-04T04:58:17.771Z"
-    },
-    {
-      "id": "act-7c966296",
-      "type": "visitor",
-      "message": "Visitor opened blogs",
-      "createdAt": "2026-11-04T04:53:15.251Z"
-    },
-    {
-      "id": "act-28097b9a",
-      "type": "visitor",
-      "message": "Visitor opened creating-user-centric-lead-magnets-professional-studios",
-      "createdAt": "2026-11-04T04:51:24.867Z"
-    },
-    {
-      "id": "act-3bfeec1a",
-      "type": "visitor",
-      "message": "Visitor opened blogs",
-      "createdAt": "2026-11-04T04:51:14.547Z"
-    },
-    {
-      "id": "act-7ca2af98",
-      "type": "visitor",
-      "message": "Visitor opened home",
-      "createdAt": "2026-11-04T04:51:10.380Z"
     }
   ],
   "blogViews": {
@@ -17549,8 +17586,12 @@
     },
     "/pages/blogs/minimize-cognitive-load-web-application-design.html": {
       "count": 1,
+      "viewers": {}
+    },
+    "/pages/blogs/web-designer-vs-product-ux-designer-career-paths.html": {
+      "count": 1,
       "viewers": {
-        "6414f9659bbaf40425f8bd537dd597da849dabab4a7287ff1ef9b87fa503c8b3": 1795666007178
+        "93eabfd5819b35eff635728758046a5f8843d14d776ce3c8571247f0b5cbd2f4": 1796010981677
       }
     }
   }
