@@ -915,6 +915,23 @@
               ]
             },
             {
+              "id": "blog-ui-ux-best-practices-for-legal-tech-documentation-portals-webx-design-studio",
+              "title": "UI/UX Best Practices for Legal Tech Documentation Portals | Webx Design Studio",
+              "image": "/assets/images/blogs/legal-documentation-portal-cover.svg",
+              "imageAlt": "Refined legal documentation portal interface with search, document status and review controls",
+              "dateLabel": "Date: 04 Dec 26",
+              "dateValue": "2026-12-04",
+              "excerpt": "Design legal tech documentation portals that make complex guidance findable, understandable, accessible and safe to act on.",
+              "url": "/pages/blogs/ui-ux-best-practices-legal-tech-documentation-portals.html",
+              "tags": [
+                "legal tech UX",
+                "legal documentation portal design",
+                "legal knowledge base UX",
+                "legal tech UI design",
+                "document portal best practices"
+              ]
+            },
+            {
               "id": "blog-what-is-the-difference-between-ui-and-ux-a-practical-guide-webx-design-studio",
               "title": "What Is the Difference Between UI and UX? A Practical Guide | Webx Design Studio",
               "image": "/assets/images/blogs/ui-vs-ux-difference-2026.png",
@@ -1246,7 +1263,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.826Z",
-          "updatedAt": "2026-11-30T04:13:07.768Z"
+          "updatedAt": "2026-12-04T04:29:06.489Z"
         },
         {
           "id": "work-project-65da9f5d",
@@ -1446,7 +1463,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.826Z",
-          "updatedAt": "2026-11-30T04:13:07.768Z"
+          "updatedAt": "2026-12-04T04:29:06.489Z"
         },
         {
           "id": "work-project-f90fe35b",
@@ -1646,7 +1663,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.827Z",
-          "updatedAt": "2026-11-30T04:13:07.768Z"
+          "updatedAt": "2026-12-04T04:29:06.489Z"
         },
         {
           "id": "work-project-6b65f637",
@@ -1846,7 +1863,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.827Z",
-          "updatedAt": "2026-11-30T04:13:07.768Z"
+          "updatedAt": "2026-12-04T04:29:06.489Z"
         },
         {
           "id": "work-project-065459d6",
@@ -2046,7 +2063,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.827Z",
-          "updatedAt": "2026-11-30T04:13:07.768Z"
+          "updatedAt": "2026-12-04T04:29:06.490Z"
         },
         {
           "id": "work-project-3e820984",
@@ -2246,7 +2263,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.828Z",
-          "updatedAt": "2026-11-30T04:13:07.768Z"
+          "updatedAt": "2026-12-04T04:29:06.490Z"
         },
         {
           "id": "work-project-1c7c5246",
@@ -2446,7 +2463,7 @@
             }
           ],
           "createdAt": "2026-07-07T06:22:08.828Z",
-          "updatedAt": "2026-11-30T04:13:07.768Z"
+          "updatedAt": "2026-12-04T04:29:06.490Z"
         }
       ]
     },
@@ -2967,7 +2984,7 @@
           "html": "<nav class=\"bottom-navbar\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Logo\" class=\"logo-full\">\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\">\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"Home\" class=\"nav-icon\">\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"Work\" class=\"nav-icon\">\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"Services\" class=\"nav-icon\">\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"About\" class=\"nav-icon\">\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"Contact\" class=\"nav-icon\">\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"More\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-30T04:13:07.775Z"
+      "updatedAt": "2026-12-04T04:29:06.494Z"
     },
     "blog": {
       "editorType": "generic",
@@ -3271,7 +3288,7 @@
           "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio - Go to homepage\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\"/>\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\" loading=\"lazy\"/>\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\" aria-controls=\"moreMenu\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-30T04:13:07.777Z"
+      "updatedAt": "2026-12-04T04:29:06.496Z"
     },
     "privacy-policy": {
       "editorType": "generic",
@@ -3402,7 +3419,7 @@
           "html": "<nav class=\"bottom-navbar\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Logo\" class=\"logo-full\">\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\">\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"Home\" class=\"nav-icon\">\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"Work\" class=\"nav-icon\">\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"Services\" class=\"nav-icon\">\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"About\" class=\"nav-icon\">\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"Contact\" class=\"nav-icon\">\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"More\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-30T04:13:07.780Z"
+      "updatedAt": "2026-12-04T04:29:06.501Z"
     },
     "term-condition": {
       "editorType": "generic",
@@ -3533,7 +3550,7 @@
           "html": "<nav class=\"bottom-navbar\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Logo\" class=\"logo-full\">\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\">\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"Home\" class=\"nav-icon\">\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"Work\" class=\"nav-icon\">\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"Services\" class=\"nav-icon\">\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"About\" class=\"nav-icon\">\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"Contact\" class=\"nav-icon\">\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"More\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-30T04:13:07.780Z"
+      "updatedAt": "2026-12-04T04:29:06.501Z"
     },
     "about": {
       "editorType": "generic",
@@ -3726,7 +3743,7 @@
           "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\">\n<div class=\"bottom-nav-logo\"> <a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio - Go to homepage\"> <img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\"/> <img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\" loading=\"lazy\"/> </a> </div>\n<div class=\"bottom-nav-container\"> <a href=\"/\" class=\"nav-item\"> <img src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Home</span> </a> <a href=\"/pages/main/work.html\" class=\"nav-item\"> <img src=\"/assets/images/others/work.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Work</span> </a> <a href=\"/pages/main/services.html\" class=\"nav-item\"> <img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Services</span> </a> <a href=\"/pages/main/about.html\" class=\"nav-item active\" aria-current=\"page\"> <img src=\"/assets/images/others/about.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">About</span> </a> <a href=\"/pages/main/contact-page.html\" class=\"nav-item\"> <img src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Contact</span> </a> <button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\" aria-controls=\"moreMenu\"> <svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg> <span class=\"nav-label\">More</span> </button> </div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-30T04:13:07.781Z"
+      "updatedAt": "2026-12-04T04:29:06.503Z"
     },
     "contact": {
       "editorType": "generic",
@@ -3849,7 +3866,7 @@
           "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\">\n<div class=\"bottom-nav-logo\"> <a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio - Go to homepage\"> <img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\"/> <img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\" loading=\"lazy\"/> </a> </div>\n<div class=\"bottom-nav-container\"> <a href=\"/\" class=\"nav-item\"> <img src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Home</span> </a> <a href=\"/pages/main/work.html\" class=\"nav-item\"> <img src=\"/assets/images/others/work.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Work</span> </a> <a href=\"/pages/main/services.html\" class=\"nav-item\"> <img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Services</span> </a> <a href=\"/pages/main/about.html\" class=\"nav-item\"> <img src=\"/assets/images/others/about.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">About</span> </a> <a href=\"/pages/main/contact-page.html\" class=\"nav-item active\" aria-current=\"page\"> <img src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/> <span class=\"nav-label\">Contact</span>\n</a> <button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\" aria-controls=\"moreMenu\"> <svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg> <span class=\"nav-label\">More</span> </button> </div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-30T04:13:07.782Z"
+      "updatedAt": "2026-12-04T04:29:06.503Z"
     },
     "faq": {
       "editorType": "generic",
@@ -3980,7 +3997,7 @@
           "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio - Go to homepage\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\"/>\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\" loading=\"lazy\"/>\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\" aria-controls=\"moreMenu\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-30T04:13:07.782Z"
+      "updatedAt": "2026-12-04T04:29:06.504Z"
     },
     "services": {
       "editorType": "generic",
@@ -4177,7 +4194,7 @@
           "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\">\r\n        <div class=\"bottom-nav-logo\"> <a href=\"/\" class=\"logo-link\"\r\n                aria-label=\"Webx Design Studio - Go to homepage\"> <img src=\"/assets/images/logos/webx-logo.svg\"\r\n                    alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\" /> <img\r\n                    src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\"\r\n                    loading=\"lazy\" /> </a> </div>\r\n        <div class=\"bottom-nav-container\"> <a href=\"/\" class=\"nav-item\"> <img\r\n                    src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\"\r\n                    height=\"24\" loading=\"lazy\" /> <span class=\"nav-label\">Home</span> </a> <a\r\n                href=\"/pages/main/work.html\" class=\"nav-item\"> <img src=\"/assets/images/others/work.webp\" alt=\"\"\r\n                    class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\" /> <span\r\n                    class=\"nav-label\">Work</span> </a> <a href=\"/pages/main/services.html\" class=\"nav-item active\"\r\n                aria-current=\"page\"> <img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\"\r\n                    aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\" /> <span class=\"nav-label\">Services</span>\r\n            </a> <a href=\"/pages/main/about.html\" class=\"nav-item\"> <img src=\"/assets/images/others/about.webp\" alt=\"\"\r\n                    class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\" /> <span\r\n                    class=\"nav-label\">About</span> </a> <a href=\"/pages/main/contact-page.html\" class=\"nav-item\"> <img\r\n                    src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\"\r\n                    height=\"24\" loading=\"lazy\" /> <span class=\"nav-label\">Contact</span> </a> <button\r\n                class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\"\r\n                aria-controls=\"moreMenu\"> <svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\r\n                    <line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\" />\r\n                    <line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\" />\r\n                    <line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\" />\r\n                </svg> <span class=\"nav-label\">More</span> </button> </div>\r\n    </nav>"
         }
       ],
-      "updatedAt": "2026-11-30T04:13:07.783Z"
+      "updatedAt": "2026-12-04T04:29:06.506Z"
     },
     "service-form": {
       "editorType": "generic",
@@ -4322,7 +4339,7 @@
           "html": "<footer class=\"footer-section-form\">\n<div class=\"footer-container-form\">\n<div class=\"footer-bottom-form\">\n<p class=\"footer-copyright\">&copy;2025 Webx Design Studio. All rights reserved</p>\n</div>\n</div>\n</footer>"
         }
       ],
-      "updatedAt": "2026-11-30T04:13:07.784Z"
+      "updatedAt": "2026-12-04T04:29:06.507Z"
     },
     "thank-you-page": {
       "editorType": "generic",
@@ -4467,7 +4484,7 @@
           "html": "<footer class=\"footer-section animate-section\">\n<div class=\"footer-container\">\n<div class=\"footer-top animate-fade-in\">\n<div class=\"footer-logo\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"footer-logo-img\">\n</div>\n<div class=\"footer-social\">\n<a href=\"https://www.linkedin.com/in/piyushgohil8889/\" target=\"_blank\" class=\"social-icon\" aria-label=\"LinkedIn\">\n<img src=\"/assets/images/icons/linkedin-icon.webp\" alt=\"LinkedIn\" class=\"social-icon-img\">\n</a>\n<a href=\"https://dribbble.com/desinger8889\" target=\"_blank\" class=\"social-icon\" aria-label=\"Dribbble\">\n<img src=\"/assets/images/icons/dribbble-icon.webp\" alt=\"Dribbble\" class=\"social-icon-img\">\n</a>\n<a href=\"https://www.behance.net/Piyushgohil8889\" target=\"_blank\" class=\"social-icon\" aria-label=\"Behance\">\n<img src=\"/assets/images/icons/behance-icon.webp\" alt=\"Behance\" class=\"social-icon-img\">\n</a>\n</div>\n</div>\n<div class=\"footer-section-block animate-slide-up\">\n<h3 class=\"footer-heading\">\nServices\n<button class=\"footer-toggle\" aria-label=\"Toggle Services\">\n<span class=\"accordion-arrow-circle\">\n<svg class=\"arrow-svg\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http:/www.w3.org/2000/svg\">\n<path d=\"M5 12H19M19 12L12 5M19 12L12 19\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n</span>\n</button>\n</h3>\n<div class=\"footer-links\">\n<a href=\"/pages/main/services.html\">UI/UX Design</a>\n<a href=\"/pages/main/services.html\">Web Design</a>\n<a href=\"/pages/main/services.html\">App Design</a>\n<a href=\"/pages/main/services.html\">Marketing Emailer</a>\n<a href=\"/pages/main/services.html\">Social Media</a>\n<a href=\"/pages/main/services.html\">Logo Design</a>\n<a href=\"/pages/main/services.html\">Graphics Design</a>\n<a href=\"/pages/main/services.html\">Tool Design</a>\n<a href=\"/pages/main/services.html\">Document Design</a>\n<a href=\"/pages/main/services.html\">ETC Design</a>\n</div>\n</div>\n<div class=\"footer-section-block animate-slide-up\">\n<h3 class=\"footer-heading\">\nCompany\n<button class=\"footer-toggle\" aria-label=\"Toggle Company\">\n<span class=\"accordion-arrow-circle\">\n<svg class=\"arrow-svg\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http:/www.w3.org/2000/svg\">\n<path d=\"M5 12H19M19 12L12 5M19 12L12 19\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n</span>\n</button>\n</h3>\n<div class=\"footer-links\">\n<a href=\"/pages/main/about.html\">About Us</a>\n<a href=\"/pages/blogs/blogs.html\">Blog</a>\n<a href=\"/pages/main/contact-page.html\">Contact</a>\n<a href=\"/pages/legal/privacy-policy.html\">Privacy Policy</a>\n<a href=\"/pages/legal/term-condition.html\">Terms of Service</a>\n</div>\n</div>\n<div class=\"footer-bottom animate-fade-in\">\n<p class=\"footer-copyright\">&copy; 2025 Webx Design Studio. All rights reserved</p>\n</div>\n</div>\n<div class=\"footer-bg-text\">\n<img src=\"/assets/images/logos/webx-footer-logo-large.svg\" alt=\"Webx\" class=\"footer-bg-image\">\n</div>\n</footer>"
         }
       ],
-      "updatedAt": "2026-11-30T04:13:07.785Z"
+      "updatedAt": "2026-12-04T04:29:06.507Z"
     },
     "claude-fable-5-for-product-designers": {
       "editorType": "generic",
@@ -5332,7 +5349,7 @@
           "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio - Go to homepage\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\"/>\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\" loading=\"lazy\"/>\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\"/>\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\" aria-controls=\"moreMenu\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-30T04:13:07.774Z"
+      "updatedAt": "2026-12-04T04:29:06.492Z"
     },
     "high-converting-landing-page-2026": {
       "editorType": "generic",
@@ -5527,7 +5544,7 @@
           "html": "<nav class=\"bottom-navbar\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Logo\" class=\"logo-full\">\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\">\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"Home\" class=\"nav-icon\">\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"Work\" class=\"nav-icon\">\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"Services\" class=\"nav-icon\">\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"About\" class=\"nav-icon\">\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"Contact\" class=\"nav-icon\">\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"More\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-30T04:13:07.778Z"
+      "updatedAt": "2026-12-04T04:29:06.498Z"
     },
     "website-redesign-checklist-2026": {
       "editorType": "generic",
@@ -5722,7 +5739,7 @@
           "html": "<nav class=\"bottom-navbar\">\n<div class=\"bottom-nav-logo\">\n<a href=\"/\" class=\"logo-link\">\n<img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Logo\" class=\"logo-full\">\n<img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\">\n</a>\n</div>\n<div class=\"bottom-nav-container\">\n<a href=\"/\" class=\"nav-item\">\n<img src=\"/assets/images/others/home.webp\" alt=\"Home\" class=\"nav-icon\">\n<span class=\"nav-label\">Home</span>\n</a>\n<a href=\"/pages/main/work.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/work.webp\" alt=\"Work\" class=\"nav-icon\">\n<span class=\"nav-label\">Work</span>\n</a>\n<a href=\"/pages/main/services.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/services.webp\" alt=\"Services\" class=\"nav-icon\">\n<span class=\"nav-label\">Services</span>\n</a>\n<a href=\"/pages/main/about.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/about.webp\" alt=\"About\" class=\"nav-icon\">\n<span class=\"nav-label\">About</span>\n</a>\n<a href=\"/pages/main/contact-page.html\" class=\"nav-item\">\n<img src=\"/assets/images/others/contact.webp\" alt=\"Contact\" class=\"nav-icon\">\n<span class=\"nav-label\">Contact</span>\n</a>\n<button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"More\">\n<svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n<line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/>\n<line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/>\n<line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/>\n</svg>\n<span class=\"nav-label\">More</span>\n</button>\n</div>\n</nav>"
         }
       ],
-      "updatedAt": "2026-11-30T04:13:07.780Z"
+      "updatedAt": "2026-12-04T04:29:06.500Z"
     },
     "ai-voice-assistant-form-fields": {
       "editorType": "generic",
@@ -11197,12 +11214,343 @@
         }
       ],
       "updatedAt": "2026-11-30T03:55:51.027Z"
+    },
+    "ui-ux-best-practices-legal-tech-documentation-portals": {
+      "editorType": "generic",
+      "path": "/pages/blogs/ui-ux-best-practices-legal-tech-documentation-portals.html",
+      "title": "UI/UX Best Practices for Legal Tech Documentation Portals | Webx Design Studio",
+      "meta": "Design legal tech documentation portals that make complex guidance findable, understandable, accessible and safe to act on.",
+      "displayName": "UI/UX Best Practices for Legal Tech Documentation Portals | Webx Design Studio",
+      "summary": "blog post • published",
+      "templateStart": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>UI/UX Best Practices for Legal Tech Documentation Portals | Webx Design Studio</title>\n  <meta name=\"description\" content=\"Design legal tech documentation portals that make complex guidance findable, understandable, accessible and safe to act on.\" />\n  <meta name=\"robots\" content=\"index, follow\" /><meta name=\"author\" content=\"Webx Design Studio\" /><meta name=\"theme-color\" content=\"#ff6b00\" />\n  <meta name=\"keywords\" content=\"legal tech UX, legal documentation portal design, legal knowledge base UX, legal tech UI design, document portal best practices\" />\n  <link rel=\"canonical\" href=\"https://webxds.com/pages/blogs/ui-ux-best-practices-legal-tech-documentation-portals.html\" />\n  <meta property=\"og:type\" content=\"article\" /><meta property=\"og:title\" content=\"UI/UX Best Practices for Legal Tech Documentation Portals\" /><meta property=\"og:description\" content=\"A practical guide to legal portals that help people find trusted guidance and move forward with confidence.\" /><meta property=\"og:url\" content=\"https://webxds.com/pages/blogs/ui-ux-best-practices-legal-tech-documentation-portals.html\" /><meta property=\"og:image\" content=\"https://webxds.com/assets/images/blogs/legal-documentation-portal-cover.svg\" /><meta property=\"og:image:width\" content=\"1200\" /><meta property=\"og:image:height\" content=\"800\" /><meta property=\"og:image:alt\" content=\"Refined legal documentation portal interface with search, document status and review controls\" /><meta property=\"og:site_name\" content=\"Webx Design Studio\" /><meta property=\"og:locale\" content=\"en_IN\" /><meta property=\"article:published_time\" content=\"2026-12-04\" /><meta property=\"article:author\" content=\"Webx Design Studio\" /><meta property=\"article:section\" content=\"Legal Tech &amp; UX\" />\n  <meta name=\"twitter:card\" content=\"summary_large_image\" /><meta name=\"twitter:title\" content=\"UI/UX Best Practices for Legal Tech Documentation Portals\" /><meta name=\"twitter:description\" content=\"Design documentation portals that make legal guidance easier to find, understand and use.\" /><meta name=\"twitter:image\" content=\"https://webxds.com/assets/images/blogs/legal-documentation-portal-cover.svg\" />\n  <link rel=\"icon\" href=\"/assets/images/icons/favicon.webp\" type=\"image/webp\" sizes=\"32x32\" /><link rel=\"apple-touch-icon\" href=\"/assets/images/icons/favicon-180.webp\" sizes=\"180x180\" /><link rel=\"manifest\" href=\"/manifest.json\" />\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" /><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin /><link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap\" rel=\"stylesheet\" />\n  <link rel=\"stylesheet\" href=\"/css/style.css?v=20260731-1\" /><link rel=\"preload\" href=\"/assets/images/blogs/legal-documentation-portal-cover.svg\" as=\"image\" type=\"image/svg+xml\" />\n  <script async src=\"https://www.googletagmanager.com/gtag/js?id=G-TEN6P4R986\"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-TEN6P4R986');</script>\n  <script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"UI/UX Best Practices for Legal Tech Documentation Portals\",\"description\":\"Design legal tech documentation portals that make complex guidance findable, understandable, accessible and safe to act on.\",\"image\":[\"https://webxds.com/assets/images/blogs/legal-documentation-portal-cover.svg\",\"https://webxds.com/assets/images/blogs/legal-portal-information-architecture.svg\",\"https://webxds.com/assets/images/blogs/legal-portal-document-detail.svg\",\"https://webxds.com/assets/images/blogs/legal-portal-review-workflow.svg\"],\"url\":\"https://webxds.com/pages/blogs/ui-ux-best-practices-legal-tech-documentation-portals.html\",\"datePublished\":\"2026-12-04\",\"dateModified\":\"2026-12-04\",\"author\":{\"@type\":\"Organization\",\"name\":\"Webx Design Studio\",\"url\":\"https://webxds.com\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Webx Design Studio\",\"url\":\"https://webxds.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://webxds.com/assets/images/logos/webx-logo.svg\"}},\"keywords\":[\"legal tech UX\",\"legal documentation portal design\",\"legal knowledge base UX\",\"legal tech UI design\"],\"articleSection\":\"Legal Tech & UX\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://webxds.com/pages/blogs/ui-ux-best-practices-legal-tech-documentation-portals.html\"}}</script>\n  <script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://webxds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://webxds.com/pages/blogs/blogs.html\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"UI/UX Best Practices for Legal Tech Documentation Portals\",\"item\":\"https://webxds.com/pages/blogs/ui-ux-best-practices-legal-tech-documentation-portals.html\"}]}</script>\n  <style>\n    .legal-portal-article .eyebrow{color:#ff9b5d;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;margin:0 0 12px}.legal-portal-article .visual-figure{margin:42px 0 12px}.legal-portal-article .visual-figure img{display:block;width:100%;border-radius:22px;border:1px solid rgba(255,255,255,.14);background:#17171d}.legal-portal-article figcaption{color:#aaa;font-size:.84rem;line-height:1.5;margin:12px 6px 0}.legal-portal-article .principle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:30px 0}.legal-portal-article .principle-card{padding:24px;border:1px solid rgba(255,255,255,.16);border-radius:18px;background:linear-gradient(145deg,rgba(255,126,64,.14),rgba(255,255,255,.02))}.legal-portal-article .principle-card strong{display:block;color:#ffad6f;font-size:1.08rem;margin-bottom:8px}.legal-portal-article .portal-checklist{margin:30px 0;padding:28px;border-radius:20px;background:#fff0e5;color:#25150f}.legal-portal-article .portal-checklist h3{margin:0 0 14px;font-size:1.25rem}.legal-portal-article .portal-checklist ol{padding-left:21px;margin:0}.legal-portal-article .portal-checklist li{margin:11px 0}.legal-portal-article .pull-quote{margin:34px 0;padding:24px 28px;border-left:4px solid #ff6b00;background:rgba(255,107,0,.09);font-size:1.18rem;line-height:1.6;color:#fff}.legal-portal-article .strategy-table{width:100%;border-collapse:separate;border-spacing:0;margin:28px 0;border:1px solid rgba(255,255,255,.14);border-radius:16px;overflow:hidden}.legal-portal-article .strategy-table th,.legal-portal-article .strategy-table td{padding:16px;border-bottom:1px solid rgba(255,255,255,.1);text-align:left;vertical-align:top}.legal-portal-article .strategy-table th{color:#ffb381;background:rgba(255,107,0,.08)}.legal-portal-article .strategy-table tr:last-child td{border-bottom:0}@media(max-width:700px){.legal-portal-article .principle-grid{grid-template-columns:1fr}.legal-portal-article .visual-figure{margin-top:30px}.legal-portal-article .strategy-table{font-size:.86rem}.legal-portal-article .strategy-table th,.legal-portal-article .strategy-table td{padding:12px 10px}}\n  </style>\n</head>\n<body>",
+      "templateEnd": "</body>\n</html>\n",
+      "bodyLayout": [
+        {
+          "type": "static",
+          "html": "\n"
+        },
+        {
+          "type": "static",
+          "html": "<main>"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "section",
+          "sectionId": "ui-ux-best-practices-legal-tech-documentation-portals-section-54049188"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "section",
+          "sectionId": "ui-ux-best-practices-legal-tech-documentation-portals-section-2d86f09b"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "section",
+          "sectionId": "ui-ux-best-practices-legal-tech-documentation-portals-section-ead3103a"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "section",
+          "sectionId": "ui-ux-best-practices-legal-tech-documentation-portals-section-bd6ae18c"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "section",
+          "sectionId": "ui-ux-best-practices-legal-tech-documentation-portals-section-a4f69c13"
+        },
+        {
+          "type": "static",
+          "html": "<script src=\"/js/related-blogs.js\"></script>"
+        },
+        {
+          "type": "static",
+          "html": "\n  "
+        },
+        {
+          "type": "section",
+          "sectionId": "ui-ux-best-practices-legal-tech-documentation-portals-section-8bc345b4"
+        },
+        {
+          "type": "static",
+          "html": "\n"
+        },
+        {
+          "type": "static",
+          "html": "</main>"
+        },
+        {
+          "type": "static",
+          "html": "\n"
+        },
+        {
+          "type": "section",
+          "sectionId": "ui-ux-best-practices-legal-tech-documentation-portals-section-facae262"
+        },
+        {
+          "type": "static",
+          "html": "\n"
+        },
+        {
+          "type": "static",
+          "html": "<button class=\"scroll-to-top\" id=\"scrollToTop\" aria-label=\"Scroll to top of page\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" aria-hidden=\"true\"><path d=\"M10 15V5M10 5L5 10M10 5L15 10\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></svg></button>"
+        },
+        {
+          "type": "static",
+          "html": "\n"
+        },
+        {
+          "type": "static",
+          "html": "<div class=\"more-menu-overlay\" id=\"moreMenu\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Full navigation menu\"><div class=\"more-menu-inner\"><div class=\"more-menu-left\"><div class=\"more-menu-column\"><a href=\"/\" class=\"more-link\"><span class=\"more-link-label\">Home</span></a><a href=\"/pages/main/work.html\" class=\"more-link\"><span class=\"more-link-label\">Work</span></a><a href=\"/pages/main/services.html\" class=\"more-link\"><span class=\"more-link-label\">Services</span></a><a href=\"/pages/main/faq.html\" class=\"more-link\"><span class=\"more-link-label\">FAQ</span></a></div><div class=\"more-menu-column\"><a href=\"/pages/main/about.html\" class=\"more-link\"><span class=\"more-link-label\">About</span></a><a href=\"/pages/blogs/blogs.html\" class=\"more-link\"><span class=\"more-link-label\">Blog</span></a><a href=\"/pages/main/contact-page.html\" class=\"more-link\"><span class=\"more-link-label\">Contact</span></a><a href=\"/pages/legal/term-condition.html\" class=\"more-link\"><span class=\"more-link-label\">Term &amp; Conditions</span></a><a href=\"/pages/legal/privacy-policy.html\" class=\"more-link\"><span class=\"more-link-label\">Privacy Policy</span></a></div></div><aside class=\"more-menu-right\"><div class=\"more-cta-content\"><h2 class=\"more-cta-title\">Let's create<br>experiences<br>together.</h2><p class=\"more-cta-sub\">We value our connection and want to create lasting memories.</p><a href=\"/pages/main/contact-page.html\" class=\"more-cta-button\"><span>CONTACT US</span><svg width=\"18\" height=\"18\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M3 13L13 3M13 3H5M13 3V11\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></svg></a></div></aside></div></div>"
+        },
+        {
+          "type": "static",
+          "html": "\n"
+        },
+        {
+          "type": "section",
+          "sectionId": "ui-ux-best-practices-legal-tech-documentation-portals-section-9d6cd335"
+        },
+        {
+          "type": "static",
+          "html": "\n"
+        },
+        {
+          "type": "static",
+          "html": "<script src=\"/js/skeleton-loader.js\"></script>"
+        },
+        {
+          "type": "static",
+          "html": "<script src=\"/js/script.js?v=20260731-1\"></script>"
+        },
+        {
+          "type": "static",
+          "html": "<script src=\"/js/blog-meta.js?v=20260824-3\"></script>"
+        },
+        {
+          "type": "static",
+          "html": "<script src=\"/js/cta-phone-override.js?v=3\"></script>"
+        },
+        {
+          "type": "static",
+          "html": "<script>!function(){var u=encodeURIComponent(location.href),t=encodeURIComponent(document.title);document.getElementById('share-linkedin').href='https://www.linkedin.com/sharing/share-offsite/?url='+u;document.getElementById('share-facebook').href='https://www.facebook.com/sharer/sharer.php?u='+u;document.getElementById('share-twitter').href='https://twitter.com/intent/tweet?url='+u+'&text='+t;if('serviceWorker'in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(e){console.warn('Service worker registration failed:',e)})}();</script>"
+        },
+        {
+          "type": "static",
+          "html": "\n"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ui-ux-best-practices-legal-tech-documentation-portals-section-54049188",
+          "label": "Blog page header",
+          "enabled": true,
+          "html": "<section class=\"blog-hero-section\" aria-label=\"Blog page header\"><nav class=\"home-navbar\" aria-label=\"Main navigation\"><div class=\"home-nav-container\"><div class=\"home-logo\"><a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio home\"><img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" width=\"140\" height=\"40\" loading=\"eager\" /></a></div><a href=\"/pages/main/contact-page.html\" class=\"home-contact-btn\"><span>CONTACT US</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M3 13L13 3M13 3H5M13 3V11\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></svg></a></div></nav></section>"
+        },
+        {
+          "id": "ui-ux-best-practices-legal-tech-documentation-portals-section-2d86f09b",
+          "label": "Breadcrumb",
+          "enabled": true,
+          "html": "<section class=\"breadcrumb-section\" aria-label=\"Breadcrumb\"><div class=\"breadcrumb-container\"><nav class=\"breadcrumb-nav\"><a href=\"/\" class=\"breadcrumb-link\">Home</a><span class=\"breadcrumb-separator\" aria-hidden=\"true\">&rsaquo;</span><a href=\"/pages/blogs/blogs.html\" class=\"breadcrumb-link\">Blog</a><span class=\"breadcrumb-separator\" aria-hidden=\"true\">&rsaquo;</span><span class=\"breadcrumb-current\" aria-current=\"page\">Legal documentation portal UX</span></nav></div></section>"
+        },
+        {
+          "id": "ui-ux-best-practices-legal-tech-documentation-portals-section-ead3103a",
+          "label": "Blog article featured image",
+          "enabled": true,
+          "html": "<section class=\"blog-detail-hero\" aria-label=\"Blog article featured image\"><div class=\"blog-hero-image-container\"><img src=\"/assets/images/blogs/legal-documentation-portal-cover.svg\" alt=\"Refined legal documentation portal interface with search, document status and review controls\" class=\"blog-hero-image\" width=\"1200\" height=\"800\" loading=\"eager\" /><div class=\"squiggle squiggle-1\" aria-hidden=\"true\"></div><div class=\"squiggle squiggle-2\" aria-hidden=\"true\"></div><div class=\"squiggle squiggle-3\" aria-hidden=\"true\"></div></div></section>"
+        },
+        {
+          "id": "ui-ux-best-practices-legal-tech-documentation-portals-section-bd6ae18c",
+          "label": "Blog article content",
+          "enabled": true,
+          "html": "<section class=\"blog-detail-content\" aria-label=\"Blog article content\"><div class=\"blog-content-container\">\n    <header class=\"blog-header\"><p class=\"eyebrow\">Legal Tech &amp; UX / 10 min read</p><h1 class=\"blog-title\">UI/UX Best Practices for Legal Tech Documentation Portals</h1><div class=\"blog-tags-date-row\"><div class=\"blog-tags\" aria-label=\"Article tags\"><span class=\"blog-tag\">legal tech UX</span><span class=\"blog-tag\">documentation portal design</span><span class=\"blog-tag\">legal knowledge base</span><span class=\"blog-tag\">enterprise UX</span></div><time class=\"blog-date\" datetime=\"2026-12-04\">Date: 04 Dec 26</time></div><p class=\"blog-byline\" data-blog-path=\"/pages/blogs/ui-ux-best-practices-legal-tech-documentation-portals.html\"><span class=\"blog-author\">By Webx Design Studio</span><span class=\"blog-meta-separator\" aria-hidden=\"true\">&bull;</span><span class=\"blog-view-count\" aria-live=\"polite\">0 views</span></p><div class=\"blog-social-share\" aria-label=\"Share this article\"><a href=\"#\" class=\"blog-social-icon\" aria-label=\"Share on LinkedIn\" id=\"share-linkedin\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/assets/images/icons/linkedin-icon.svg\" alt=\"LinkedIn\" width=\"24\" height=\"24\" loading=\"lazy\" /></a><a href=\"#\" class=\"blog-social-icon\" aria-label=\"Share on Facebook\" id=\"share-facebook\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/assets/images/icons/facebook-icon.svg\" alt=\"Facebook\" width=\"24\" height=\"24\" loading=\"lazy\" /></a><a href=\"#\" class=\"blog-social-icon\" aria-label=\"Share on X\" id=\"share-twitter\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/assets/images/icons/twitter-icon.svg\" alt=\"X\" width=\"24\" height=\"24\" loading=\"lazy\" /></a></div></header>\n    <article class=\"blog-article legal-portal-article\" itemscope itemtype=\"https://schema.org/BlogPosting\">\n      <meta itemprop=\"headline\" content=\"UI/UX Best Practices for Legal Tech Documentation Portals\" /><meta itemprop=\"datePublished\" content=\"2026-12-04\" />\n      <p class=\"blog-intro\">A legal documentation portal is rarely just a repository. It is where someone arrives with a live question, a looming deadline or a risky decision—and needs guidance they can trust quickly.</p>\n      <p class=\"blog-intro\">That makes the UX job unusually demanding. The interface must help people find the right information, understand its boundaries, confirm that it is current and take the next appropriate action without presenting legal content as one-size-fits-all advice.</p>\n      <section class=\"blog-page-section\" aria-labelledby=\"job\"><h2 class=\"section-heading\" id=\"job\">Design for the job, not the filing cabinet</h2><p class=\"section-text\">Internal teams do not think in folder trees. They think: “Can we use this clause?”, “What does this policy require?” or “Who should review this?” Start your architecture with those real questions and jobs to be done, then map the content model underneath.</p><div class=\"principle-grid\"><div class=\"principle-card\"><strong>Question-led search</strong><span>Support natural-language questions, plain-English synonyms and useful suggestions—not only formal document names.</span></div><div class=\"principle-card\"><strong>Task-led paths</strong><span>Bundle guidance, templates, approvals and escalation routes around a familiar work task.</span></div><div class=\"principle-card\"><strong>Topic-led browsing</strong><span>Keep a clear browsing route for people who know the area but do not yet know the right question.</span></div></div><figure class=\"visual-figure\"><img src=\"/assets/images/blogs/legal-portal-information-architecture.svg\" alt=\"Legal portal information architecture connecting questions, tasks and topics to governed content and next actions\" width=\"1200\" height=\"720\" loading=\"lazy\" /><figcaption>Search, task paths and browsing should converge on the same governed guidance—not competing versions of it.</figcaption></figure></section>\n      <section class=\"blog-page-section\" aria-labelledby=\"context\"><h2 class=\"section-heading\" id=\"context\">Put context beside the guidance</h2><p class=\"section-text\">Legal content loses value when people cannot tell where it applies. Each document should make its scope obvious: jurisdiction, business unit, content owner, review date, governing source and version status. This is not metadata for a hidden panel; it is decision-making information.</p><p class=\"section-text\">Use clear labels such as <em>Current</em>, <em>Under review</em> or <em>Archived</em>. If content has a defined audience or jurisdiction, say so near the title before a reader invests time in a page that does not apply to them.</p><figure class=\"visual-figure\"><img src=\"/assets/images/blogs/legal-portal-document-detail.svg\" alt=\"Legal guidance page showing a current status, jurisdiction, owner, source link and version comparison control\" width=\"1200\" height=\"720\" loading=\"lazy\" /><figcaption>A reliable portal shows the limits and ownership of a document where the reader needs to make a judgement.</figcaption></figure></section>\n      <section class=\"blog-page-section\" aria-labelledby=\"read\"><h2 class=\"section-heading\" id=\"read\">Make dense information easier to read without oversimplifying it</h2><p class=\"section-text\">Plain language is not the same as removing necessary nuance. It means using informative headings, short introductions, defined terms, descriptive links and progressive disclosure so readers can orient themselves before they encounter detail.</p><table class=\"strategy-table\"><thead><tr><th>Reader moment</th><th>Helpful interface pattern</th><th>What to avoid</th></tr></thead><tbody><tr><td>Scanning for relevance</td><td>Purpose statement, scope labels and a concise summary</td><td>A page that begins with unbroken legal prose</td></tr><tr><td>Understanding a rule</td><td>Structured headings, definitions and anchored references</td><td>Links named only “click here” or unexplained acronyms</td></tr><tr><td>Checking a source</td><td>Visible citations, version history and document owner</td><td>Untraceable copies with no date or provenance</td></tr></tbody></table><blockquote class=\"pull-quote\">Confidence comes from showing people what applies, why it applies and what they can do next.</blockquote></section>\n      <section class=\"blog-page-section\" aria-labelledby=\"workflow\"><h2 class=\"section-heading\" id=\"workflow\">Give every document a safe next step</h2><p class=\"section-text\">A portal should not leave users at the end of a page wondering whether they are allowed to act. Next-step controls can offer a template, save an item, compare versions, route a question to the legal team or start an approval request. The right action depends on the document and the user’s role.</p><p class=\"section-text\">Be explicit when a human review is required. A well-designed handoff keeps the relevant source, user context and decision history connected, so the legal team does not need to reconstruct the request from a forwarded link.</p><figure class=\"visual-figure\"><img src=\"/assets/images/blogs/legal-portal-review-workflow.svg\" alt=\"Legal documentation workflow progressing from find to review, decision and recorded outcome\" width=\"1200\" height=\"720\" loading=\"lazy\" /><figcaption>Action-oriented guidance helps teams move from reading to an accountable outcome with fewer side conversations.</figcaption></figure></section>\n      <section class=\"blog-page-section\" aria-labelledby=\"access\"><h2 class=\"section-heading\" id=\"access\">Treat accessibility and error states as core legal UX</h2><p class=\"section-text\">Accessibility is especially important when content may be essential to a person’s work or rights. Use semantic page structure, sufficient colour contrast, keyboard-operable controls, meaningful focus states and documents that work with screen readers. Do not make a status understandable through colour alone.</p><ul class=\"section-list\"><li><strong>Search with no result:</strong> suggest alternative terms, nearby topics and a route to request help.</li><li><strong>Permission denied:</strong> explain why access is limited and who can grant it—without exposing sensitive content.</li><li><strong>Outdated link:</strong> redirect readers to the current item and keep an auditable record of the replacement.</li><li><strong>Long document:</strong> offer an on-page outline, stable anchors and a readable print or download view.</li></ul></section>\n      <section class=\"blog-page-section\" aria-labelledby=\"measure\"><h2 class=\"section-heading\" id=\"measure\">Measure confidence, not only clicks</h2><p class=\"section-text\">Search volume and page views reveal demand, but they do not prove that someone found usable guidance. Pair those metrics with search refinements, zero-result queries, time to successful task completion, escalation reasons and feedback at the point of use. Review these signals with legal operations and the teams who use the portal every day.</p><div class=\"portal-checklist\"><h3>Legal documentation portal pre-launch checklist</h3><ol><li>Can a first-time visitor find content through a question, a task or a topic?</li><li>Does every important page show its scope, jurisdiction, owner and review status?</li><li>Can readers scan key guidance before diving into detailed source material?</li><li>Are citations, definitions and version history easy to locate?</li><li>Does the page offer a safe, role-appropriate next action?</li><li>Are review requests routed with enough source context to be useful?</li><li>Can keyboard and screen-reader users complete the core journeys?</li><li>Have zero results, access limits, expired content and broken links been intentionally designed?</li></ol></div></section>\n      <section class=\"blog-page-section\" aria-labelledby=\"finish\"><h2 class=\"section-heading\" id=\"finish\">The goal: make trusted guidance feel usable</h2><p class=\"section-text\">The strongest legal tech portals do not try to make legal work disappear. They make the reliable path easier to see: the right source, the right context and the right next step. That is how an archive becomes a decision-support experience.</p><p class=\"section-text\">Need help turning complex expert content into a clear digital experience? <a href=\"/pages/main/contact-page.html\" class=\"blog-cta-link\">Talk to Webx Design Studio about your legal tech product UX</a>.</p></section>\n    </article>\n  </div></section>"
+        },
+        {
+          "id": "ui-ux-best-practices-legal-tech-documentation-portals-section-a4f69c13",
+          "label": "Related blogs",
+          "enabled": true,
+          "html": "<section class=\"related-blogs-section\" data-current=\"ui-ux-best-practices-legal-tech-documentation-portals\" aria-label=\"Related blogs\"></section>"
+        },
+        {
+          "id": "ui-ux-best-practices-legal-tech-documentation-portals-section-8bc345b4",
+          "label": "Call to action - start your project",
+          "enabled": true,
+          "html": "<section class=\"cta-banner-section\" aria-label=\"Call to action - start your project\"><div class=\"cta-banner-content\"><h2 class=\"cta-banner-title\">Ready to build something meaningful?</h2><a href=\"/pages/main/contact-page.html\" class=\"cta-banner-button\"><span>START YOUR PROJECT</span><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17L17 7M17 7H7M17 7V17\" /></svg></a></div></section>"
+        },
+        {
+          "id": "ui-ux-best-practices-legal-tech-documentation-portals-section-facae262",
+          "label": "Site footer",
+          "enabled": true,
+          "html": "<footer class=\"footer-section animate-section\" aria-label=\"Site footer\"><div class=\"footer-container\"><div class=\"footer-top animate-fade-in\"><div class=\"footer-logo\"><img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"footer-logo-img\" width=\"140\" height=\"40\" loading=\"lazy\" /></div><div class=\"footer-social\"><a href=\"https://www.linkedin.com/in/piyushgohil8889\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"social-icon\" aria-label=\"Webx Design Studio on LinkedIn\"><img src=\"/assets/images/icons/linkedin-icon.webp\" alt=\"LinkedIn\" width=\"24\" height=\"24\" loading=\"lazy\" /></a><a href=\"https://dribbble.com/desinger8889\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"social-icon\" aria-label=\"Webx Design Studio on Dribbble\"><img src=\"/assets/images/icons/dribbble-icon.webp\" alt=\"Dribbble\" width=\"24\" height=\"24\" loading=\"lazy\" /></a><a href=\"https://www.behance.net/Piyushgohil8889\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"social-icon\" aria-label=\"Webx Design Studio on Behance\"><img src=\"/assets/images/icons/behance-icon.webp\" alt=\"Behance\" width=\"24\" height=\"24\" loading=\"lazy\" /></a></div></div><div class=\"footer-section-block animate-slide-up\"><h3 class=\"footer-heading\">Services</h3><div class=\"footer-links\"><a href=\"/pages/main/services.html\">UI/UX Design</a><a href=\"/pages/main/services.html\">Web Design</a><a href=\"/pages/main/services.html\">App Design</a><a href=\"/pages/main/services.html\">Marketing Emailer</a></div></div><div class=\"footer-section-block animate-slide-up\"><h3 class=\"footer-heading\">Company</h3><div class=\"footer-links\"><a href=\"/pages/main/about.html\">About Us</a><a href=\"/pages/blogs/blogs.html\">Blog</a><a href=\"/pages/main/contact-page.html\">Contact</a><a href=\"/pages/legal/privacy-policy.html\">Privacy Policy</a><a href=\"/pages/legal/term-condition.html\">Terms of Service</a></div></div><div class=\"footer-bottom animate-fade-in\"><p class=\"footer-copyright\">&copy; 2026 Webx Design Studio. All rights reserved</p></div></div><div class=\"footer-bg-text\" aria-hidden=\"true\"><img src=\"/assets/images/logos/webx-footer-logo-large.svg\" alt=\"\" class=\"footer-bg-image\" loading=\"lazy\" /></div></footer>"
+        },
+        {
+          "id": "ui-ux-best-practices-legal-tech-documentation-portals-section-9d6cd335",
+          "label": "Bottom navigation",
+          "enabled": true,
+          "html": "<nav class=\"bottom-navbar\" aria-label=\"Bottom navigation\"><div class=\"bottom-nav-logo\"><a href=\"/\" class=\"logo-link\" aria-label=\"Webx Design Studio - Go to homepage\"><img src=\"/assets/images/logos/webx-logo.svg\" alt=\"Webx Design Studio\" class=\"logo-full\" width=\"100\" height=\"30\" loading=\"lazy\" /><img src=\"/assets/images/icons/webx-icon.svg\" alt=\"Webx\" class=\"logo-icon\" width=\"32\" height=\"32\" loading=\"lazy\" /></a></div><div class=\"bottom-nav-container\"><a href=\"/\" class=\"nav-item\"><img src=\"/assets/images/others/home.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\" /><span class=\"nav-label\">Home</span></a><a href=\"/pages/main/work.html\" class=\"nav-item\"><img src=\"/assets/images/others/work.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\" /><span class=\"nav-label\">Work</span></a><a href=\"/pages/main/services.html\" class=\"nav-item\"><img src=\"/assets/images/others/services.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\" /><span class=\"nav-label\">Services</span></a><a href=\"/pages/main/about.html\" class=\"nav-item\"><img src=\"/assets/images/others/about.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\" /><span class=\"nav-label\">About</span></a><a href=\"/pages/main/contact-page.html\" class=\"nav-item\"><img src=\"/assets/images/others/contact.webp\" alt=\"\" class=\"nav-icon\" aria-hidden=\"true\" width=\"24\" height=\"24\" loading=\"lazy\" /><span class=\"nav-label\">Contact</span></a><button class=\"nav-item more-toggle\" type=\"button\" aria-label=\"Open full navigation menu\" aria-expanded=\"false\" aria-controls=\"moreMenu\"><svg class=\"more-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><line x1=\"5\" y1=\"8\" x2=\"19\" y2=\"8\"/><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/><line x1=\"5\" y1=\"16\" x2=\"19\" y2=\"16\"/></svg><span class=\"nav-label\">More</span></button></div></nav>"
+        }
+      ],
+      "updatedAt": "2026-12-04T04:26:35.968Z"
     }
   },
   "services": [],
   "leads": [],
   "tracking": {
     "sessions": [
+      {
+        "id": "sess-cb268dc5f245f1a23f4f19e9",
+        "visitorId": "669bfc79-b572-4cb0-af47-bf53574d0bfe",
+        "createdAt": "2026-12-04T04:27:58.354Z",
+        "lastSeenAt": "2026-12-04T04:28:58.558Z",
+        "currentPage": "blogs",
+        "path": "/blogs",
+        "referrer": "http://localhost:3000/",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 60,
+        "scrollDepth": 59,
+        "eventCount": 0,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
+      {
+        "id": "sess-ad0ef3110f20e1a23f4efac4",
+        "visitorId": "669bfc79-b572-4cb0-af47-bf53574d0bfe",
+        "createdAt": "2026-12-04T04:27:50.380Z",
+        "lastSeenAt": "2026-12-04T04:27:58.239Z",
+        "currentPage": "home",
+        "path": "/",
+        "referrer": "http://localhost:3000/blogs/ui-ux-best-practices-legal-tech-documentation-portals",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 0,
+        "scrollDepth": 0,
+        "eventCount": 2,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
+      {
+        "id": "sess-b9c49bf16270981a23f4e1128",
+        "visitorId": "669bfc79-b572-4cb0-af47-bf53574d0bfe",
+        "createdAt": "2026-12-04T04:26:50.579Z",
+        "lastSeenAt": "2026-12-04T04:27:50.192Z",
+        "currentPage": "ui-ux-best-practices-legal-tech-documentation-portals",
+        "path": "/blogs/ui-ux-best-practices-legal-tech-documentation-portals",
+        "referrer": "http://localhost:3000/blogs",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 45,
+        "scrollDepth": 68,
+        "eventCount": 3,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
+      {
+        "id": "sess-6cecce51101121a23f4deb3c",
+        "visitorId": "669bfc79-b572-4cb0-af47-bf53574d0bfe",
+        "createdAt": "2026-12-04T04:26:40.869Z",
+        "lastSeenAt": "2026-12-04T04:26:50.328Z",
+        "currentPage": "blogs",
+        "path": "/blogs",
+        "referrer": "http://localhost:3000/",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 0,
+        "scrollDepth": 0,
+        "eventCount": 1,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
+      {
+        "id": "sess-9c30d763fb2ff81a23f4dd7dd",
+        "visitorId": "669bfc79-b572-4cb0-af47-bf53574d0bfe",
+        "createdAt": "2026-12-04T04:26:35.928Z",
+        "lastSeenAt": "2026-12-04T04:26:40.744Z",
+        "currentPage": "home",
+        "path": "/",
+        "referrer": "Direct",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 0,
+        "scrollDepth": 0,
+        "eventCount": 2,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
+      {
+        "id": "sess-8628295accf221a23f3b1675",
+        "visitorId": "669bfc79-b572-4cb0-af47-bf53574d0bfe",
+        "createdAt": "2026-12-04T04:06:06.752Z",
+        "lastSeenAt": "2026-12-04T04:29:06.509Z",
+        "currentPage": "blogs",
+        "path": "/blogs",
+        "referrer": "http://localhost:3000/",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 480,
+        "scrollDepth": 4,
+        "eventCount": 0,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
+      {
+        "id": "sess-bd775b0d646f181a23f3b099e",
+        "visitorId": "669bfc79-b572-4cb0-af47-bf53574d0bfe",
+        "createdAt": "2026-12-04T04:06:03.468Z",
+        "lastSeenAt": "2026-12-04T04:06:06.617Z",
+        "currentPage": "home",
+        "path": "/",
+        "referrer": "Direct",
+        "viewport": "1920x919",
+        "device": "desktop",
+        "timezone": "Asia/Calcutta",
+        "language": "en-US",
+        "locationLabel": "en-US | Asia/Calcutta",
+        "activeSeconds": 0,
+        "scrollDepth": 0,
+        "eventCount": 2,
+        "pageViews": 1,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        "ip": "1::*"
+      },
       {
         "id": "sess-26bdb4d0ec9281a22aa42b45",
         "visitorId": "8802e780-94a5-4bf9-be68-97faa0dcb2f7",
@@ -11362,349 +11710,99 @@
         "pageViews": 1,
         "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
         "ip": "1::*"
-      },
-      {
-        "id": "sess-02375d5c86c8e81a21608d365",
-        "visitorId": "4fe30742-0886-496f-b4f5-3a1e627e724c",
-        "createdAt": "2026-11-26T04:06:46.924Z",
-        "lastSeenAt": "2026-11-26T04:18:15.527Z",
-        "currentPage": "minimize-cognitive-load-web-application-design",
-        "path": "/blogs/minimize-cognitive-load-web-application-design",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 270,
-        "scrollDepth": 96,
-        "eventCount": 0,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-b5602376c12ab1a21608a4c2",
-        "visitorId": "4fe30742-0886-496f-b4f5-3a1e627e724c",
-        "createdAt": "2026-11-26T04:06:34.985Z",
-        "lastSeenAt": "2026-11-26T04:06:46.718Z",
-        "currentPage": "blogs",
-        "path": "/blogs",
-        "referrer": "http://localhost:3000/",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 1,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-3baefdeab559b81a2160668f7",
-        "visitorId": "4fe30742-0886-496f-b4f5-3a1e627e724c",
-        "createdAt": "2026-11-26T04:04:08.699Z",
-        "lastSeenAt": "2026-11-26T04:06:34.858Z",
-        "currentPage": "home",
-        "path": "/",
-        "referrer": "Direct",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 135,
-        "scrollDepth": 0,
-        "eventCount": 2,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-a40104cf45ed481a20bbd22ec",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:07:54.385Z",
-        "lastSeenAt": "2026-11-24T04:10:09.994Z",
-        "currentPage": "blogs",
-        "path": "/blogs",
-        "referrer": "http://localhost:3000/blogs/how-to-conduct-user-research-on-a-limited-budget",
-        "viewport": "440x956",
-        "device": "mobile",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 135,
-        "scrollDepth": 33,
-        "eventCount": 0,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-fe640ff6649021a20bbc8fa8",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:07:16.687Z",
-        "lastSeenAt": "2026-11-24T04:07:54.174Z",
-        "currentPage": "how-to-conduct-user-research-on-a-limited-budget",
-        "path": "/blogs/how-to-conduct-user-research-on-a-limited-budget",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 30,
-        "scrollDepth": 87,
-        "eventCount": 2,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-9f95a8b3581b081a20bbc85aa",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:07:14.133Z",
-        "lastSeenAt": "2026-11-24T04:07:16.564Z",
-        "currentPage": "blogs",
-        "path": "/blogs",
-        "referrer": "http://localhost:3000/work/dharmesh-enterprise",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 1,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-f2efb5b704b8481a20bbc4aee",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:06:59.095Z",
-        "lastSeenAt": "2026-11-24T04:07:13.996Z",
-        "currentPage": "dharmesh-enterprise",
-        "path": "/work/dharmesh-enterprise",
-        "referrer": "http://localhost:3000/",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 3,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-03c7f5205f8621a20bbbca1e",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:06:26.234Z",
-        "lastSeenAt": "2026-11-24T04:06:58.965Z",
-        "currentPage": "home",
-        "path": "/",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 30,
-        "scrollDepth": 37,
-        "eventCount": 21,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-dba4bb0458bbc1a20bbba404",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:06:16.366Z",
-        "lastSeenAt": "2026-11-24T04:06:25.899Z",
-        "currentPage": "blogs",
-        "path": "/blogs",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 1,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-4a94148a2077c1a20bba629e",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:04:54.089Z",
-        "lastSeenAt": "2026-11-24T04:06:16.261Z",
-        "currentPage": "blogs",
-        "path": "/blogs",
-        "referrer": "http://localhost:3000/blogs/impact-ai-modern-ui-ux-design-workflow",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 75,
-        "scrollDepth": 4,
-        "eventCount": 2,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-aa3d540158ca51a20bba40d5",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:04:45.438Z",
-        "lastSeenAt": "2026-11-24T04:04:53.990Z",
-        "currentPage": "impact-ai-modern-ui-ux-design-workflow",
-        "path": "/blogs/impact-ai-modern-ui-ux-design-workflow",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 2,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-5df1d561f628d81a20bba3219",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:04:41.721Z",
-        "lastSeenAt": "2026-11-24T04:04:45.315Z",
-        "currentPage": "blogs",
-        "path": "/blogs",
-        "referrer": "http://localhost:3000/contact",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 1,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-998b8779d1ae681a20bba1a5a",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:04:35.586Z",
-        "lastSeenAt": "2026-11-24T04:04:41.560Z",
-        "currentPage": "contact",
-        "path": "/contact",
-        "referrer": "http://localhost:3000/blogs/how-to-conduct-user-research-on-a-limited-budget",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 2,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-70e2d383c08d581a20bb9e1ff",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:04:21.147Z",
-        "lastSeenAt": "2026-11-24T04:04:35.444Z",
-        "currentPage": "how-to-conduct-user-research-on-a-limited-budget",
-        "path": "/blogs/how-to-conduct-user-research-on-a-limited-budget",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 1,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-039064bd0e2ae1a20bb6988e",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:00:45.749Z",
-        "lastSeenAt": "2026-11-24T04:04:17.076Z",
-        "currentPage": "how-to-conduct-user-research-on-a-limited-budget",
-        "path": "/blogs/how-to-conduct-user-research-on-a-limited-budget",
-        "referrer": "http://localhost:3000/blogs",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 135,
-        "scrollDepth": 87,
-        "eventCount": 0,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-841b673fae4d51a20bb653d3",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:00:28.221Z",
-        "lastSeenAt": "2026-11-24T04:00:45.609Z",
-        "currentPage": "blogs",
-        "path": "/blogs",
-        "referrer": "http://localhost:3000/",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 15,
-        "scrollDepth": 5,
-        "eventCount": 1,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
-      },
-      {
-        "id": "sess-bb6e4d8d91d1881a20bb64124",
-        "visitorId": "72df650e-4461-4c04-954f-bc97fb21ca1e",
-        "createdAt": "2026-11-24T04:00:23.379Z",
-        "lastSeenAt": "2026-11-24T04:00:28.010Z",
-        "currentPage": "home",
-        "path": "/",
-        "referrer": "Direct",
-        "viewport": "1920x919",
-        "device": "desktop",
-        "timezone": "Asia/Calcutta",
-        "language": "en-US",
-        "locationLabel": "en-US | Asia/Calcutta",
-        "activeSeconds": 0,
-        "scrollDepth": 0,
-        "eventCount": 2,
-        "pageViews": 1,
-        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-        "ip": "1::*"
       }
     ],
     "events": [
+      {
+        "id": "evt-9c1872b6",
+        "sessionId": "sess-ad0ef3110f20e1a23f4efac4",
+        "page": "home",
+        "type": "click",
+        "target": "a.more-link",
+        "text": "Blog",
+        "createdAt": "2026-12-04T04:27:58.239Z"
+      },
+      {
+        "id": "evt-766086f6",
+        "sessionId": "sess-ad0ef3110f20e1a23f4efac4",
+        "page": "home",
+        "type": "click",
+        "target": "button.nav-item.more-toggle",
+        "text": "More",
+        "createdAt": "2026-12-04T04:27:56.925Z"
+      },
+      {
+        "id": "evt-1f0cb2c5",
+        "sessionId": "sess-b9c49bf16270981a23f4e1128",
+        "page": "ui-ux-best-practices-legal-tech-documentation-portals",
+        "type": "click",
+        "target": "a.nav-item",
+        "text": "Home",
+        "createdAt": "2026-12-04T04:27:50.192Z"
+      },
+      {
+        "id": "evt-6380c88a",
+        "sessionId": "sess-b9c49bf16270981a23f4e1128",
+        "page": "ui-ux-best-practices-legal-tech-documentation-portals",
+        "type": "click",
+        "target": "button.cta-project-close",
+        "text": "×",
+        "createdAt": "2026-12-04T04:27:48.663Z"
+      },
+      {
+        "id": "evt-ec57a70b",
+        "sessionId": "sess-b9c49bf16270981a23f4e1128",
+        "page": "ui-ux-best-practices-legal-tech-documentation-portals",
+        "type": "click",
+        "target": "a.cta-banner-button",
+        "text": "START YOUR PROJECT",
+        "createdAt": "2026-12-04T04:27:47.210Z"
+      },
+      {
+        "id": "evt-e0a28927",
+        "sessionId": "sess-6cecce51101121a23f4deb3c",
+        "page": "blogs",
+        "type": "click",
+        "target": "a.blog-read-more",
+        "text": "READ MORE",
+        "createdAt": "2026-12-04T04:26:50.328Z"
+      },
+      {
+        "id": "evt-b733cbcb",
+        "sessionId": "sess-9c30d763fb2ff81a23f4dd7dd",
+        "page": "home",
+        "type": "click",
+        "target": "a.more-link",
+        "text": "Blog",
+        "createdAt": "2026-12-04T04:26:40.744Z"
+      },
+      {
+        "id": "evt-415cee20",
+        "sessionId": "sess-9c30d763fb2ff81a23f4dd7dd",
+        "page": "home",
+        "type": "click",
+        "target": "button.nav-item.more-toggle",
+        "text": "More",
+        "createdAt": "2026-12-04T04:26:39.673Z"
+      },
+      {
+        "id": "evt-21de5ee1",
+        "sessionId": "sess-bd775b0d646f181a23f3b099e",
+        "page": "home",
+        "type": "click",
+        "target": "a.more-link",
+        "text": "Blog",
+        "createdAt": "2026-12-04T04:06:06.617Z"
+      },
+      {
+        "id": "evt-795e63aa",
+        "sessionId": "sess-bd775b0d646f181a23f3b099e",
+        "page": "home",
+        "type": "click",
+        "target": "button.nav-item.more-toggle",
+        "text": "More",
+        "createdAt": "2026-12-04T04:06:05.603Z"
+      },
       {
         "id": "evt-d2c32ac8",
         "sessionId": "sess-26bdb4d0ec9281a22aa42b45",
@@ -16114,96 +16212,6 @@
         "target": "textarea.cta-project-textarea",
         "text": "",
         "createdAt": "2026-08-14T05:35:34.303Z"
-      },
-      {
-        "id": "evt-5e8154ea",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "textarea.cta-project-textarea",
-        "text": "",
-        "createdAt": "2026-08-14T05:35:31.943Z"
-      },
-      {
-        "id": "evt-bf5dbe22",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "textarea.cta-project-textarea",
-        "text": "",
-        "createdAt": "2026-08-14T05:35:30.571Z"
-      },
-      {
-        "id": "evt-1dc93856",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "textarea.cta-project-textarea",
-        "text": "",
-        "createdAt": "2026-08-14T05:35:30.393Z"
-      },
-      {
-        "id": "evt-25b0110e",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "textarea.cta-project-textarea",
-        "text": "",
-        "createdAt": "2026-08-14T05:35:21.683Z"
-      },
-      {
-        "id": "evt-59f03aab",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "textarea.cta-project-textarea",
-        "text": "",
-        "createdAt": "2026-08-14T05:35:21.500Z"
-      },
-      {
-        "id": "evt-e8051e9f",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "textarea.cta-project-textarea",
-        "text": "",
-        "createdAt": "2026-08-14T05:35:21.366Z"
-      },
-      {
-        "id": "evt-ae7c9e33",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "textarea.cta-project-textarea",
-        "text": "",
-        "createdAt": "2026-08-14T05:35:06.265Z"
-      },
-      {
-        "id": "evt-a4a3dd19",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "button.cta-project-field-icon.cta-project-voice-button",
-        "text": "",
-        "createdAt": "2026-08-14T05:35:00.934Z"
-      },
-      {
-        "id": "evt-a8cfb681",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "button.cta-project-button",
-        "text": "CONTINUE",
-        "createdAt": "2026-08-14T05:34:58.480Z"
-      },
-      {
-        "id": "evt-8772d6ac",
-        "sessionId": "sess-fbb4fcc751d60819ffe840562",
-        "page": "home",
-        "type": "click",
-        "target": "button.cta-project-service-option",
-        "text": "UI/UX Design",
-        "createdAt": "2026-08-14T05:34:57.816Z"
       }
     ],
     "replays": []
@@ -17010,6 +17018,31 @@
       "sections": []
     },
     {
+      "id": "blog-ui-ux-best-practices-for-legal-tech-documentation-portals-webx-design-studio",
+      "title": "UI/UX Best Practices for Legal Tech Documentation Portals | Webx Design Studio",
+      "slug": "ui-ux-best-practices-legal-tech-documentation-portals",
+      "metaTitle": "UI/UX Best Practices for Legal Tech Documentation Portals | Webx Design Studio | Webx Design Studio",
+      "metaDescription": "Design legal tech documentation portals that make complex guidance findable, understandable, accessible and safe to act on.",
+      "image": "/assets/images/blogs/legal-documentation-portal-cover.svg",
+      "imageAlt": "Refined legal documentation portal interface with search, document status and review controls",
+      "dateValue": "2026-12-04",
+      "dateLabel": "Date: 04 Dec 26",
+      "excerpt": "Design legal tech documentation portals that make complex guidance findable, understandable, accessible and safe to act on.",
+      "intro": "",
+      "author": "Webx Design Studio",
+      "tags": [
+        "legal tech UX",
+        "legal documentation portal design",
+        "legal knowledge base UX",
+        "legal tech UI design",
+        "document portal best practices"
+      ],
+      "keywords": [],
+      "status": "published",
+      "url": "/pages/blogs/ui-ux-best-practices-legal-tech-documentation-portals.html",
+      "sections": []
+    },
+    {
       "id": "blog-what-is-the-difference-between-ui-and-ux-a-practical-guide-webx-design-studio",
       "title": "What Is the Difference Between UI and UX? A Practical Guide | Webx Design Studio",
       "slug": "ui-vs-ux-difference-guide",
@@ -17110,6 +17143,48 @@
     }
   ],
   "activity": [
+    {
+      "id": "act-25deee08",
+      "type": "visitor",
+      "message": "Visitor opened blogs",
+      "createdAt": "2026-12-04T04:27:58.387Z"
+    },
+    {
+      "id": "act-e0038a9d",
+      "type": "visitor",
+      "message": "Visitor opened home",
+      "createdAt": "2026-12-04T04:27:50.414Z"
+    },
+    {
+      "id": "act-fb21c13e",
+      "type": "visitor",
+      "message": "Visitor opened ui-ux-best-practices-legal-tech-documentation-portals",
+      "createdAt": "2026-12-04T04:26:50.618Z"
+    },
+    {
+      "id": "act-803f8010",
+      "type": "visitor",
+      "message": "Visitor opened blogs",
+      "createdAt": "2026-12-04T04:26:40.908Z"
+    },
+    {
+      "id": "act-1c004137",
+      "type": "visitor",
+      "message": "Visitor opened home",
+      "createdAt": "2026-12-04T04:26:35.968Z"
+    },
+    {
+      "id": "act-f5874c5b",
+      "type": "visitor",
+      "message": "Visitor opened blogs",
+      "createdAt": "2026-12-04T04:06:06.792Z"
+    },
+    {
+      "id": "act-61a0b547",
+      "type": "visitor",
+      "message": "Visitor opened home",
+      "createdAt": "2026-12-04T04:06:03.499Z"
+    },
     {
       "id": "act-ab0f23b2",
       "type": "visitor",
@@ -17427,48 +17502,6 @@
       "type": "visitor",
       "message": "Visitor opened blogs",
       "createdAt": "2026-11-05T04:09:58.861Z"
-    },
-    {
-      "id": "act-971742f3",
-      "type": "visitor",
-      "message": "Visitor opened contact",
-      "createdAt": "2026-11-05T04:09:56.052Z"
-    },
-    {
-      "id": "act-a9d58b0a",
-      "type": "visitor",
-      "message": "Visitor opened designing-clear-effective-empty-state-screens",
-      "createdAt": "2026-11-05T04:09:41.286Z"
-    },
-    {
-      "id": "act-6fda725a",
-      "type": "visitor",
-      "message": "Visitor opened designing-clear-effective-empty-state-screens",
-      "createdAt": "2026-11-05T04:06:52.058Z"
-    },
-    {
-      "id": "act-228094fe",
-      "type": "visitor",
-      "message": "Visitor opened blogs",
-      "createdAt": "2026-11-05T04:06:44.783Z"
-    },
-    {
-      "id": "act-70b3cb0e",
-      "type": "visitor",
-      "message": "Visitor opened home",
-      "createdAt": "2026-11-05T04:06:41.255Z"
-    },
-    {
-      "id": "act-a900a82e",
-      "type": "visitor",
-      "message": "Visitor opened creating-user-centric-lead-magnets-professional-studios",
-      "createdAt": "2026-11-04T05:04:05.201Z"
-    },
-    {
-      "id": "act-894c9710",
-      "type": "visitor",
-      "message": "Visitor opened creating-user-centric-lead-magnets-professional-studios",
-      "createdAt": "2026-11-04T05:03:58.823Z"
     }
   ],
   "blogViews": {
@@ -17590,8 +17623,12 @@
     },
     "/pages/blogs/web-designer-vs-product-ux-designer-career-paths.html": {
       "count": 1,
+      "viewers": {}
+    },
+    "/pages/blogs/ui-ux-best-practices-legal-tech-documentation-portals.html": {
+      "count": 1,
       "viewers": {
-        "93eabfd5819b35eff635728758046a5f8843d14d776ce3c8571247f0b5cbd2f4": 1796010981677
+        "e0a837faafd77eb401457a80655fe8522c0712f26694cb44d7f382a1dc73b5a8": 1796358410844
       }
     }
   }
