@@ -10864,6 +10864,7 @@ body.inner-video-bg main > .work-page-section {
     margin-bottom: clamp(14px, 2vw, 14px)
 }
 
+.blog-article :where(p, li) a:any-link,
 .section-text .blog-cta-link {
     color: #fea800;
     font-weight: 600;
@@ -10873,10 +10874,18 @@ body.inner-video-bg main > .work-page-section {
     transition: color 0.2s ease, text-decoration-color 0.2s ease
 }
 
+.blog-article :where(p, li) a:any-link:is(:hover, :focus-visible),
 .section-text .blog-cta-link:hover,
 .section-text .blog-cta-link:focus-visible {
     color: #ffc14d;
     text-decoration-color: #ffc14d
+}
+
+.blog-article .section-text .blog-cta-link {
+    display: inline-block;
+    max-width: 100%;
+    font-size: clamp(14px, 1.4vw, 16px);
+    white-space: normal
 }
 
 .section-list {
