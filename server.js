@@ -6,6 +6,8 @@ const fsp = require("fs/promises");
 
 const path = require("path");
 
+const os = require("os");
+
 const crypto = require("crypto");
 
 const zlib = require("zlib");
@@ -19,6 +21,9 @@ const DATA_DIR = path.join(ROOT, "data");
 const REPLAY_VIDEO_DIR = path.join(DATA_DIR, "replays");
 
 const STORE_PATH = path.join(DATA_DIR, "store.json");
+
+const BLOG_VIEWS_DIR = process.env.WEBX_BLOG_VIEWS_DIR || path.join(os.homedir(), ".webxds");
+const BLOG_VIEWS_PATH = path.join(BLOG_VIEWS_DIR, "blog-views.json");
 
 const ADMIN_MEDIA_DIR = path.join(ROOT, "assets", "images", "admin-content");
 
@@ -182,14 +187,15 @@ function nowIso() {
     return (new Date).toISOString();
 }
 
+function readJsonFile(filePath) {
+    return JSON.parse(fs.readFileSync(filePath, "utf8").replace(/^\uFEFF/, ""));
+}
+
 function readStore() {
     try {
-        let raw = fs.readFileSync(STORE_PATH, "utf8");
-        if (raw.charCodeAt(0) === 65279) {
-            raw = raw.slice(1);
-        }
-        return JSON.parse(raw);
+        return readJsonFile(STORE_PATH);
     } catch (error) {
+        if (error.code !== "ENOENT") throw error;
         console.error("Error reading store:", error.message);
         return {
             settings: {},
@@ -1836,37 +1842,55 @@ function normalizeBlogViewPath(value) {
     return candidate;
 }
 
-function ensureBlogViews(store) {
-    if (!store.blogViews || typeof store.blogViews !== "object" || Array.isArray(store.blogViews)) store.blogViews = {};
-    for (const [blogPath, record] of Object.entries(store.blogViews)) {
-        if (!normalizeBlogViewPath(blogPath) || !record || typeof record !== "object") {
-            delete store.blogViews[blogPath];
+function validateBlogViews(records, filePath) {
+    if (!records || typeof records !== "object" || Array.isArray(records)) {
+        throw new Error(`Invalid blog view data in ${filePath}`);
+    }
+    return records;
+}
+
+function readBlogViews() {
+    return validateBlogViews(readJsonFile(BLOG_VIEWS_PATH), BLOG_VIEWS_PATH);
+}
+
+function writeBlogViews(records) {
+    const tempPath = BLOG_VIEWS_PATH + ".tmp";
+    fs.writeFileSync(tempPath, JSON.stringify(records), { mode: 0o600 });
+    fs.renameSync(tempPath, BLOG_VIEWS_PATH);
+}
+
+function initializeBlogViews() {
+    fs.mkdirSync(BLOG_VIEWS_DIR, { recursive: true, mode: 0o700 });
+    try {
+        readBlogViews();
+        return;
+    } catch (error) {
+        if (error.code !== "ENOENT") throw error;
+    }
+    const records = validateBlogViews(readStore().blogViews ?? {}, STORE_PATH);
+    pruneBlogViewers(records);
+    writeBlogViews(records);
+}
+
+function pruneBlogViewers(records) {
+    const cutoff = Date.now() - BLOG_VIEW_DEDUPLICATION_MS;
+    for (const [blogPath, record] of Object.entries(records)) {
+        if (!normalizeBlogViewPath(blogPath) || !record || typeof record !== "object" || Array.isArray(record)) {
+            delete records[blogPath];
             continue;
         }
         record.count = Math.max(0, Math.floor(Number(record.count) || 0));
         if (!record.viewers || typeof record.viewers !== "object" || Array.isArray(record.viewers)) record.viewers = {};
-    }
-}
-
-function pruneBlogViewers(store) {
-    ensureBlogViews(store);
-    const cutoff = Date.now() - BLOG_VIEW_DEDUPLICATION_MS;
-    for (const record of Object.values(store.blogViews)) {
         for (const [viewerHash, timestamp] of Object.entries(record.viewers)) {
             if (!Number.isFinite(Number(timestamp)) || Number(timestamp) < cutoff) delete record.viewers[viewerHash];
         }
     }
 }
 
-function getBlogViewCount(store, blogPath) {
-    ensureBlogViews(store);
-    return Math.max(0, Math.floor(Number(store.blogViews[blogPath]?.count) || 0));
-}
-
-function getBlogMeta(post, store) {
+function getBlogMeta(post, records) {
     return {
         author: sanitizeText(post.author, "Webx Design Studio"),
-        views: getBlogViewCount(store, post.url)
+        views: records[post.url]?.count || 0
     };
 }
 
@@ -2254,7 +2278,6 @@ function withStore(mutator) {
         ensureWorkPageStructure(store);
         ensureGenericPagesStructure(store);
         pruneTracking(store);
-        pruneBlogViewers(store);
         const result = await mutator(store);
         writeStore(store);
         broadcast(store);
@@ -2494,13 +2517,6 @@ function serveFile(reqPath, res, req) {
 
 async function handleApi(req, res, url) {
     console.log("Handling API:", url.pathname, req.method);
-    const store = readStore();
-    ensureAdminUsers(store);
-    ensureHomePageStructure(store);
-    ensureWorkPageStructure(store);
-    ensureGenericPagesStructure(store);
-    pruneTracking(store);
-    pruneBlogViewers(store);
     const pathname = url.pathname;
     if (pathname.startsWith("/api/blogs/") && req.method === "OPTIONS") {
         res.writeHead(204, {
@@ -2514,8 +2530,9 @@ async function handleApi(req, res, url) {
     }
     if (pathname === "/api/blogs/meta" && req.method === "GET") {
         const blogs = await collectPublishedStaticBlogs();
+        const records = readBlogViews();
         const metadata = {};
-        for (const blog of blogs) metadata[blog.url] = getBlogMeta(blog, store);
+        for (const blog of blogs) metadata[blog.url] = getBlogMeta(blog, records);
         sendPublicBlogJson(res, 200, {
             blogs: metadata
         });
@@ -2541,29 +2558,31 @@ async function handleApi(req, res, url) {
         }
         const viewerHash = crypto.createHash("sha256").update(`${blogPath}:${visitorId}`).digest("hex");
         const now = Date.now();
-        let persistedStore;
-        await withStore(async current => {
-            ensureBlogViews(current);
-            const record = current.blogViews[blogPath] || {
-                count: 0,
-                viewers: {}
-            };
-            if (!record.viewers[viewerHash] || now - Number(record.viewers[viewerHash]) >= BLOG_VIEW_DEDUPLICATION_MS) {
-                record.count = Math.max(0, Math.floor(Number(record.count) || 0)) + 1;
-                record.viewers[viewerHash] = now;
-            }
-            current.blogViews[blogPath] = record;
-            persistedStore = current;
-        });
+        // Keep the read, increment and atomic replacement synchronous in this server process.
+        const records = readBlogViews();
+        pruneBlogViewers(records);
+        const record = records[blogPath] || { count: 0, viewers: {} };
+        if (!record.viewers[viewerHash] || now - Number(record.viewers[viewerHash]) >= BLOG_VIEW_DEDUPLICATION_MS) {
+            record.count++;
+            record.viewers[viewerHash] = now;
+            records[blogPath] = record;
+            writeBlogViews(records);
+        }
         sendPublicBlogJson(res, 200, {
             ok: true,
             blog: {
                 path: blogPath,
-                ...getBlogMeta(blog, persistedStore)
+                ...getBlogMeta(blog, records)
             }
         });
         return;
     }
+    const store = readStore();
+    ensureAdminUsers(store);
+    ensureHomePageStructure(store);
+    ensureWorkPageStructure(store);
+    ensureGenericPagesStructure(store);
+    pruneTracking(store);
     if (pathname === "/api/public/bootstrap" && req.method === "GET") {
         try {
             sendJson(res, 200, getPublicBootstrap(store, url.searchParams.get("pathname") || "/"));
@@ -3390,6 +3409,7 @@ function listenOn(port, maxRetries = 10) {
 }
 
 async function startServer() {
+    initializeBlogViews();
     try {
         const store = readStore();
         await syncStoreBlogsWithFileSystem(store);
@@ -3401,4 +3421,7 @@ async function startServer() {
     listenOn(PORT);
 }
 
-startServer();
+startServer().catch(error => {
+    console.error("Server startup failed:", error);
+    process.exitCode = 1;
+});
